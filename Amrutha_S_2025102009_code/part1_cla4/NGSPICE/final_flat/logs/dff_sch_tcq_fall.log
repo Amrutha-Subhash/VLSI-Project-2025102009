@@ -1,0 +1,49 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * dff characterisation (sch) tcq_fall
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d0                                         1.8
+x0.f_cb                                    1.8
+x0.f_xm                                    1.8
+x0.f_xmb                           7.12264e-09
+x0.f_qm                                    1.8
+x0.f_xs                                    1.8
+x0.f_xsb                           7.12264e-09
+q0                                         1.8
+ql0                                7.12264e-09
+vd0#branch                        -5.42999e-12
+vclk#branch                                  0
+vdd#branch                        -8.07284e-11
+
+ Reference value :  2.24250e-09
+ Reference value :  4.63250e-09
+No. of Data Rows : 6041
+tf0                 =  9.84740e-11 targ=  3.09847e-09 trig=  3.00000e-09
+qa0                 =  8.32575e-09
+qb0                 =  1.07320e-08
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Error: measure  tr0  trig(TARG) : out of interval
+ meas tran tr0 trig v(clk) val=0.9 rise=2 targ v(q0) val=0.9 rise=1 td=2.5n failed!
+

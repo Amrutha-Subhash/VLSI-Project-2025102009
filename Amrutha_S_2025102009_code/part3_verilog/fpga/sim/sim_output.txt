@@ -1,0 +1,10 @@
+VCD info: dumpfile sim/tb_boolean_top.vcd opened for output.
+ok   simd mode=0 A=ff B=01 c0=0 -> c8=1 c4=1 S=00
+ok   simd mode=0 A=ff B=00 c0=1 -> c8=1 c4=1 S=00
+ok   simd mode=1 A=ff B=01 c0=0 -> c8=0 c4=1 S=f0
+ok   simd mode=1 A=99 B=77 c0=0 -> c8=1 c4=1 S=00
+ok   simd mode=0 A=99 B=77 c0=0 -> c8=1 c4=1 S=10
+ok   cla4 view 7+C -> cout,S = 10011
+auto steps checked; trigger pulses seen: 5
+TOTAL: 38 checks, 0 errors -> PASS
+sim/tb_boolean_top.v:97: $finish called at 7935000 (1ps)

@@ -1,0 +1,89 @@
+* SPICE3 file created from BLK_DFF_flat.ext - technology: scmos
+
+M1000 f_xmb f_xm vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1001 f_xs f_cb f_qm vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1002 f_cb clk vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1003 f_xmb f_xm gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1004 f_xm f_cb f_qm vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1005 f_xs clk q vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1006 f_xs clk f_qm gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1007 f_cb clk gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1008 f_xm clk d vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1009 f_xm clk f_qm gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1010 f_xs f_cb q gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1011 f_qm f_xmb vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1012 f_xm f_cb d gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1013 f_qm f_xmb gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1014 q f_xsb vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1015 f_xsb f_xs vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1016 q f_xsb gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1017 f_xsb f_xs gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+C0 gnd f_xs 0.22228f
+C1 f_xmb f_qm 0.17603f
+C2 vdd f_xm 0.20522f
+C3 f_qm f_cb 0.17843f
+C4 gnd f_qm 0.2944f
+C5 vdd f_xmb 0.40669f
+C6 vdd f_cb 0.32626f
+C7 clk d 0.01049f
+C8 f_xm f_xmb 0.13407f
+C9 f_xm f_cb 0.14426f
+C10 gnd f_xm 0.22228f
+C11 clk f_xsb 0.00492f
+C12 clk q 0.01391f
+C13 f_xsb q 0.17603f
+C14 f_xmb f_cb 0.04905f
+C15 gnd f_xmb 0.30269f
+C16 gnd f_cb 0.46509f
+C17 clk f_xs 0.35893f
+C18 f_xsb f_xs 0.13407f
+C19 vdd d 0.05739f
+C20 f_xs q 0.62697f
+C21 clk f_qm 0.58234f
+C22 f_xs f_qm 0.61987f
+C23 vdd clk 0.25475f
+C24 vdd f_xsb 0.40669f
+C25 vdd q 0.26374f
+C26 f_xm d 0.61854f
+C27 vdd f_xs 0.20545f
+C28 vdd f_qm 0.32113f
+C29 f_xm clk 0.50825f
+C30 d f_cb 0.19622f
+C31 gnd d 0.06792f
+C32 clk f_xmb 0.00492f
+C33 clk f_cb 0.29177f
+C34 f_xsb f_cb 0.04905f
+C35 gnd clk 0.3671f
+C36 gnd f_xsb 0.30269f
+C37 f_xm f_qm 0.62965f
+C38 q f_cb 0.45054f
+C39 gnd q 0.21484f
+C40 f_xs f_cb 0.2728f
+C41 q 0 0.42162f **FLOATING
+C42 f_qm 0 0.79f **FLOATING
+C43 d 0 0.06444f **FLOATING
+C44 f_xsb 0 0.54552f **FLOATING
+C45 f_xs 0 0.98275f **FLOATING
+C46 f_cb 0 1.30108f **FLOATING
+C47 f_xmb 0 0.54552f **FLOATING
+C48 f_xm 0 0.9365f **FLOATING
+C49 clk 0 1.60561f **FLOATING
+C50 vdd 0 12.6905f **FLOATING

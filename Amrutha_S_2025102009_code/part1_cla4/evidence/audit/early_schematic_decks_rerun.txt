@@ -1,0 +1,28 @@
+Re-run on 2026-11-15 with ngspice-47, copies of NGSPICE/cla4_transient.spice and NGSPICE/cla4_sklansky_transient.spice (unchanged)
+== cla4_transient
+q_supply            =  -9.02205e-13 from=  1.00000e-08 to=  5.00000e-08
+td_s0_fall          =  1.53046e-10 targ=  1.02030e-08 trig=  1.00500e-08
+td_s1_fall          =  2.58439e-10 targ=  1.03084e-08 trig=  1.00500e-08
+td_s2_fall          =  2.94654e-10 targ=  1.03447e-08 trig=  1.00500e-08
+td_s3_fall          =  3.35563e-10 targ=  1.03856e-08 trig=  1.00500e-08
+td_c4_rise          =  1.82286e-10 targ=  1.02323e-08 trig=  1.00500e-08
+td_s0_rise          =  1.56540e-10 targ=  3.03065e-08 trig=  3.01500e-08
+td_s1_rise          =  2.66066e-10 targ=  3.04161e-08 trig=  3.01500e-08
+td_s2_rise          =  3.03453e-10 targ=  3.04535e-08 trig=  3.01500e-08
+td_s3_rise          =  3.42747e-10 targ=  3.04927e-08 trig=  3.01500e-08
+td_c4_fall          =  1.46174e-10 targ=  3.02962e-08 trig=  3.01500e-08
+== cla4_sklansky_transient
+q_supply            =  -8.01239e-13 from=  1.00000e-08 to=  5.00000e-08
+td_s0_fall          =  1.47412e-10 targ=  1.01974e-08 trig=  1.00500e-08
+td_s1_fall          =  2.52577e-10 targ=  1.03026e-08 trig=  1.00500e-08
+td_s2_fall          =  2.51206e-10 targ=  1.03012e-08 trig=  1.00500e-08
+td_s3_fall          =  2.51435e-10 targ=  1.03014e-08 trig=  1.00500e-08
+td_c4_rise          =  6.38156e-11 targ=  1.01138e-08 trig=  1.00500e-08
+td_s0_rise          =  1.59093e-10 targ=  3.03091e-08 trig=  3.01500e-08
+td_s1_rise          =  2.65897e-10 targ=  3.04159e-08 trig=  3.01500e-08
+td_s2_rise          =  2.66533e-10 targ=  3.04165e-08 trig=  3.01500e-08
+td_s3_rise          =  2.66616e-10 targ=  3.04166e-08 trig=  3.01500e-08
+td_c4_fall          =  7.93152e-11 targ=  3.02293e-08 trig=  3.01500e-08
+Pavg = -1.8 V * q_supply / 40 ns:
+  cla4_transient          40.60 uW (q=-9.02205e-13)
+  cla4_sklansky_transient 36.06 uW (q=-8.01239e-13)

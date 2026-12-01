@@ -1,0 +1,35 @@
+* BLK_PG waveform (sch)
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+Va0 a0 0 PWL(0 0 1.475n 0 1.525n 1.8 4.475n 1.8 4.525n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Va1 a1 0 PWL(0 0 1.475n 0 1.525n 1.8 4.475n 1.8 4.525n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Va2 a2 0 PWL(0 0 1.475n 0 1.525n 1.8 4.475n 1.8 4.525n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Va3 a3 0 PWL(0 0 1.475n 0 1.525n 1.8 4.475n 1.8 4.525n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Vb0 b0 0 PWL(0 0 2.975n 0 3.025n 1.8 5.975n 1.8 6.025n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Vb1 b1 0 PWL(0 0 2.975n 0 3.025n 1.8 5.975n 1.8 6.025n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Vb2 b2 0 PWL(0 0 2.975n 0 3.025n 1.8 5.975n 1.8 6.025n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Vb3 b3 0 PWL(0 0 2.975n 0 3.025n 1.8 5.975n 1.8 6.025n 0 7.475n 0 7.525n 1.8 8.975n 1.8 9.025n 0 11.5n 0 )
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 p0 p1 p2 p3 g0 g1 g2 g3 vdd 0 BLK_PG
+XLD_p0 p0 ld_p0 vdd 0 INV
+XLD_p1 p1 ld_p1 vdd 0 INV
+XLD_p2 p2 ld_p2 vdd 0 INV
+XLD_p3 p3 ld_p3 vdd 0 INV
+XLD_g0 g0 ld_g0 vdd 0 INV
+XLD_g1 g1 ld_g1 vdd 0 INV
+XLD_g2 g2 ld_g2 vdd 0 INV
+XLD_g3 g3 ld_g3 vdd 0 INV
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 5p 10.5n
+set curplottitle="Amrutha-S-2025102009-Q3-PG"
+hardcopy plots/blk_pg_sch.ps v(a0)+7.5 v(b0)+5 v(p0)+2.5 v(g0)
+.endc
+.end

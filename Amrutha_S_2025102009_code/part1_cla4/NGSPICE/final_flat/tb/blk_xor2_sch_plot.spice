@@ -1,0 +1,24 @@
+* BLK_XOR2 waveform (sch)
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+Va a 0 PWL(0 0 1.475n 0 1.525n 1.8 4.475n 1.8 4.525n 0 5.975n 0 6.025n 1.8 8.975n 1.8 9.025n 0 11.975n 0 
++ 12.025n 1.8 16.475n 1.8 16.525n 0 20.5n 0 )
+Vb b 0 PWL(0 0 2.975n 0 3.025n 1.8 7.475n 1.8 7.525n 0 10.475n 0 10.525n 1.8 13.475n 1.8 13.525n 0 14.975n 0 
++ 15.025n 1.8 17.975n 1.8 18.025n 0 20.5n 0 )
+Xdut a b y vdd 0 BLK_XOR2
+XLD_y y ld_y vdd 0 INV
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 5p 19.5n
+set curplottitle="Amrutha-S-2025102009-Q3-XOR2"
+hardcopy plots/blk_xor2_sch.ps v(a)+5 v(b)+2.5 v(y)
+.endc
+.end

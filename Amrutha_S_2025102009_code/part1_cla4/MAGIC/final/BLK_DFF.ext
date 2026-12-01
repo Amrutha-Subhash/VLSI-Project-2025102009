@@ -1,0 +1,154 @@
+timestamp 1794603232
+version 
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use TG f_t4 1 0 198 0 1 0
+use TG f_t3 1 0 126 0 1 0
+use TG f_t2 1 0 90 0 1 0
+use TG f_t1 1 0 18 0 1 0
+use INV f_is2 1 0 180 0 1 0
+use INV f_is1 1 0 162 0 1 0
+use INV f_im2 1 0 72 0 1 0
+use INV f_im1 1 0 54 0 1 0
+use INV f_ick 1 0 0 0 1 0
+node "q" 2 360.027 192 32 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 158 112 115 56 0 0 0 0 0 0
+node "f_xsb" 2 307.678 174 32 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 158 112 70 38 0 0 0 0 0 0
+node "f_qm" 3 728.497 84 32 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 237 168 295 128 0 0 0 0 0 0
+node "f_xmb" 2 307.678 66 32 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 158 112 70 38 0 0 0 0 0 0
+node "d" 0 56.5589 30 50 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "f_cb" 6 831.627 12 41 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 260 190 970 398 0 0 0 0 0 0
+node "clk" 6 931.62 3 59 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 260 190 1150 470 0 0 0 0 0 0
+node "f_xs" 3 765.029 147 68 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 237 168 385 164 0 0 0 0 0 0
+node "f_xm" 3 718.499 39 68 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 237 168 385 164 0 0 0 0 0 0
+node "gnd!" 3 1148.83 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2000 516 0 0 0 0 0 0 0 0 0 0
+node "vdd!" 3 1148.83 -16 90 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2000 516 0 0 0 0 0 0 0 0 0 0
+cap "f_xs" "f_xsb" 8.7
+cap "f_xs" "q" 8.7
+cap "f_xsb" "q" 56.295
+cap "f_qm" "f_cb" 161.028
+cap "f_cb" "f_xm" 9.91722
+cap "f_qm" "f_xm" 8.7
+cap "f_xs" "clk" 229.635
+cap "f_xsb" "clk" 0.811477
+cap "clk" "q" 0.811477
+cap "clk" "f_xmb" 0.811477
+cap "f_xs" "f_cb" 18.2115
+cap "f_xs" "f_qm" 8.7
+cap "f_xsb" "f_cb" 46.3123
+cap "clk" "d" 0.676231
+cap "f_cb" "q" 92.4738
+cap "f_cb" "f_xmb" 46.3123
+cap "f_qm" "f_xmb" 56.295
+cap "f_cb" "clk" 20.6459
+cap "f_xmb" "f_xm" 8.7
+cap "f_qm" "clk" 27.3172
+cap "f_cb" "d" 11.1162
+cap "clk" "f_xm" 256.158
+cap "d" "f_xm" 10.44
+cap "f_ick/Y" "f_ick/vdd!" 0.0576121
+cap "f_t1/A" "f_ick/A" 2.81712
+cap "f_im2/Y" "f_im1/A" 1.05618
+cap "f_ick/A" "f_im1/A" 117.497
+cap "f_ick/A" "f_ick/gnd!" -0.110828
+cap "f_ick/A" "f_ick/vdd!" 30.7293
+cap "f_ick/A" "f_ick/Y" -1.64096
+cap "f_im1/Y" "f_ick/gnd!" 79.6052
+cap "f_im1/Y" "f_im1/A" -1.99791
+cap "f_im1/Y" "f_ick/vdd!" 148.289
+cap "f_im1/Y" "f_ick/Y" 2.74101
+cap "f_t1/A" "f_im1/A" -9.56029
+cap "f_ick/A" "f_im2/Y" 0.00123521
+cap "f_t1/A" "f_ick/Y" -7.00764
+cap "f_im1/Y" "f_im2/Y" -4.09637
+cap "f_ick/A" "f_im1/Y" 4.10382
+cap "f_im1/A" "f_ick/gnd!" -0.110828
+cap "f_im1/A" "f_ick/vdd!" 29.8379
+cap "f_im1/A" "f_ick/Y" 5.35224
+cap "f_ick/Y" "f_ick/gnd!" 17.2374
+cap "f_t2/ENB" "f_im2/gnd!" 25.8114
+cap "f_im2/Y" "f_t2/B" 2.1099
+cap "f_im2/gnd!" "f_is1/Y" 71.8186
+cap "f_is1/A" "f_im2/gnd!" -0.110828
+cap "f_im2/Y" "f_im2/gnd!" 21.5855
+cap "f_im2/gnd!" "f_t2/B" -1.42109e-14
+cap "f_t2/EN" "f_im2/vdd!" 34.5772
+cap "f_t2/ENB" "f_t2/EN" 114.817
+cap "f_t2/EN" "f_is1/Y" 3.16612
+cap "f_t2/EN" "f_is1/A" 2.28987
+cap "f_im2/Y" "f_t2/EN" 170.62
+cap "f_t2/ENB" "f_im2/vdd!" -0.102442
+cap "f_t2/EN" "f_t2/B" 1.1989
+cap "f_im2/vdd!" "f_is1/Y" 148.289
+cap "f_t2/EN" "f_im2/gnd!" 0.328789
+cap "f_im2/vdd!" "f_is1/A" 27.8325
+cap "f_t2/ENB" "f_is1/Y" 1.62919
+cap "f_t2/ENB" "f_is1/A" 121.188
+cap "f_im2/Y" "f_im2/vdd!" 0.170064
+cap "f_im2/Y" "f_t2/ENB" 3.30103
+cap "f_im2/vdd!" "f_t2/B" 8.34309
+cap "f_is1/A" "f_is1/Y" -2.71294
+cap "f_t2/ENB" "f_t2/B" -4.40932
+cap "f_im2/Y" "f_im2/A" -4.33296
+cap "f_im2/Y" "f_is1/A" -6.49768
+cap "f_is1/gnd!" "f_is2/Y" 10.1514
+cap "f_t4/B" "f_t4/ENB" -6.39417
+cap "f_t4/B" "f_is2/Y" 0.603384
+cap "f_t4/EN" "f_is1/gnd!" 4.69905
+cap "f_is2/Y" "f_t4/ENB" 6.10182
+cap "f_is1/gnd!" "f_is1/Y" 7.05023
+cap "f_t4/B" "f_is1/vdd!" 10.5837
+cap "f_t4/EN" "f_t4/ENB" 0.364033
+cap "f_t4/B" "f_is1/Y" 0.715033
+cap "f_t4/EN" "f_is2/Y" 165.96
+cap "f_is1/vdd!" "f_t4/ENB" 16.9676
+cap "f_is1/Y" "f_t4/ENB" 0.937695
+cap "f_is1/vdd!" "f_is2/Y" 0.170064
+cap "f_is2/Y" "f_is1/Y" -7.63421
+cap "f_t4/EN" "f_is1/vdd!" -0.133332
+cap "f_t4/EN" "f_is1/Y" 1.11182
+merge "f_t4/vdd!" "f_is1/vdd!" -4058.39 0 0 0 0 -2800 -962 0 0 0 0 0 0 0 0 -1872 -612 0 0 0 0 0 0 0 0 0 0
+merge "f_is1/vdd!" "f_is2/vdd!"
+merge "f_is2/vdd!" "f_t3/vdd!"
+merge "f_t3/vdd!" "f_ick/vdd!"
+merge "f_ick/vdd!" "f_im1/vdd!"
+merge "f_im1/vdd!" "f_im2/vdd!"
+merge "f_im2/vdd!" "f_t1/vdd!"
+merge "f_t1/vdd!" "f_t2/vdd!"
+merge "f_t2/vdd!" "vdd!"
+merge "f_t2/A" "f_t3/A" -230.967 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45 -48 0 0 0 0 0 0 0 0
+merge "f_t3/A" "f_im2/Y"
+merge "f_im2/Y" "f_qm"
+merge "f_t2/B" "f_im1/A" -236.688 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45 -48 0 0 0 0 0 0 0 0
+merge "f_im1/A" "f_t1/B"
+merge "f_t1/B" "f_xm"
+merge "f_t4/ENB" "f_t2/EN" -594.677 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -75 -80 0 0 0 0 0 0 0 0
+merge "f_t2/EN" "f_t3/EN"
+merge "f_t3/EN" "f_ick/A"
+merge "f_ick/A" "f_t1/ENB"
+merge "f_t1/ENB" "clk"
+merge "f_is2/Y" "f_t4/A" -166.645 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "f_t4/A" "q"
+merge "f_im1/Y" "f_im2/A" -236.018 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "f_im2/A" "f_xmb"
+merge "f_t4/gnd!" "f_is1/gnd!" -1228.85 0 0 0 0 0 0 0 0 -2800 -962 0 0 0 0 -1872 -612 0 0 0 0 0 0 0 0 0 0
+merge "f_is1/gnd!" "f_is2/gnd!"
+merge "f_is2/gnd!" "f_t3/gnd!"
+merge "f_t3/gnd!" "f_ick/gnd!"
+merge "f_ick/gnd!" "f_im1/gnd!"
+merge "f_im1/gnd!" "f_im2/gnd!"
+merge "f_im2/gnd!" "f_t1/gnd!"
+merge "f_t1/gnd!" "f_t2/gnd!"
+merge "f_t2/gnd!" "gnd!"
+merge "f_is1/Y" "f_is2/A" -287.073 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -37 0 0 0 0 0 0 0 0
+merge "f_is2/A" "f_xsb"
+merge "f_t4/EN" "f_t2/ENB" -652.93 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -75 -80 0 0 0 0 0 0 0 0
+merge "f_t2/ENB" "f_t3/ENB"
+merge "f_t3/ENB" "f_ick/Y"
+merge "f_ick/Y" "f_t1/EN"
+merge "f_t1/EN" "f_cb"
+merge "f_t4/B" "f_is1/A" -236.975 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45 -48 0 0 0 0 0 0 0 0
+merge "f_is1/A" "f_t3/B"
+merge "f_t3/B" "f_xs"
+merge "f_t1/A" "d" -56.5589 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0

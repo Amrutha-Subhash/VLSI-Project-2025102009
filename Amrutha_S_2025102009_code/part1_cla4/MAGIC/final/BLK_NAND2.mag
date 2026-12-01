@@ -1,0 +1,23 @@
+magic
+tech scmos
+timestamp 1794603231
+<< checkpaint >>
+rect -167 -167 194 275
+<< metal1 >>
+rect -16 90 27 98
+rect 0 0 43 8
+<< metal2 >>
+rect 3 50 8 55
+rect 12 50 17 55
+rect 21 50 26 55
+use NAND2  n0
+timestamp 1794602292
+transform 1 0 0 0 1 0
+box -3 0 31 100
+<< labels >>
+rlabel metal1 -14 93 -13 94 0 vdd!
+rlabel metal1 40 3 41 4 0 gnd!
+rlabel metal2 5 52 6 53 0 a
+rlabel metal2 23 52 24 53 0 b
+rlabel metal2 14 52 15 53 0 y
+<< end >>

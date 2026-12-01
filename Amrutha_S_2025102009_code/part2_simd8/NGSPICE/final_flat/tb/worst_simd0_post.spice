@@ -1,0 +1,37 @@
+* worst simd0
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/SIMD8_CORE_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+Va0 a0 0 PWL(0 1.8 7n 1.8 )
+Va1 a1 0 PWL(0 1.8 7n 1.8 )
+Va2 a2 0 PWL(0 1.8 7n 1.8 )
+Va3 a3 0 PWL(0 0 7n 0 )
+Va4 a4 0 PWL(0 0 7n 0 )
+Va5 a5 0 PWL(0 1.8 1.975n 1.8 2.025n 0 3.975n 0 4.025n 1.8 7n 1.8 )
+Va6 a6 0 PWL(0 0 7n 0 )
+Va7 a7 0 PWL(0 0 1.975n 0 2.025n 1.8 3.975n 1.8 4.025n 0 7n 0 )
+Vb0 b0 0 PWL(0 1.8 1.975n 1.8 2.025n 0 3.975n 0 4.025n 1.8 7n 1.8 )
+Vb1 b1 0 PWL(0 0 1.975n 0 2.025n 1.8 3.975n 1.8 4.025n 0 7n 0 )
+Vb2 b2 0 PWL(0 1.8 1.975n 1.8 2.025n 0 3.975n 0 4.025n 1.8 7n 1.8 )
+Vb3 b3 0 PWL(0 0 1.975n 0 2.025n 1.8 3.975n 1.8 4.025n 0 7n 0 )
+Vb4 b4 0 PWL(0 0 1.975n 0 2.025n 1.8 3.975n 1.8 4.025n 0 7n 0 )
+Vb5 b5 0 PWL(0 1.8 7n 1.8 )
+Vb6 b6 0 PWL(0 1.8 1.975n 1.8 2.025n 0 3.975n 0 4.025n 1.8 7n 1.8 )
+Vb7 b7 0 PWL(0 0 1.975n 0 2.025n 1.8 3.975n 1.8 4.025n 0 7n 0 )
+Vc0 c0 0 PWL(0 1.8 1.975n 1.8 2.025n 0 3.975n 0 4.025n 1.8 7n 1.8 )
+Vmode mode 0 PWL(0 0 7n 0 )
+Xdut a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 c0 mode s0 s1 s2 s3 s4 s5 s6 s7 c4 c8 vdd 0 SIMD8_CORE_EXT
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 2p 6n
+set curplottitle="Amrutha-S-2025102009-PartII-Q3-worst-search-simd0-post"
+hardcopy plots/worst_simd0_post.ps v(c0)+20 v(c8)+18 v(c4)+16 v(s0)+0 v(s1)+2 v(s2)+4 v(s3)+6 v(s4)+8 v(s5)+10 v(s6)+12 v(s7)+14
+.endc
+.end

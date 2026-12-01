@@ -1,0 +1,58 @@
+{
+ "BLK_CGATE": {
+  "drc": 0,
+  "devices": 12,
+  "match": true,
+  "c_flat": 13.32593,
+  "c_hier": 13.23569,
+  "ncap": 23
+ },
+ "SIMD8_CORE": {
+  "drc": 0,
+  "devices": 508,
+  "match": true,
+  "c_flat": 563.1236399999999,
+  "c_hier": 558.35482,
+  "ncap": 1888
+ },
+ "BASE8_CORE": {
+  "drc": 0,
+  "devices": 496,
+  "match": true,
+  "c_flat": 550.16281,
+  "c_hier": 544.94472,
+  "ncap": 1866
+ },
+ "SIMD8_CG1": {
+  "drc": 0,
+  "devices": 504,
+  "match": true,
+  "c_flat": 557.4713700000002,
+  "c_hier": 552.54864,
+  "ncap": 1884
+ },
+ "SIMD8_CG2": {
+  "drc": 0,
+  "devices": 506,
+  "match": true,
+  "c_flat": 560.3393,
+  "c_hier": 555.29069,
+  "ncap": 1886
+ },
+ "SIMD8_CG3": {
+  "drc": 0,
+  "devices": 508,
+  "match": true,
+  "c_flat": 563.1236400000003,
+  "c_hier": 558.35482,
+  "ncap": 1888
+ },
+ "SIMD8_CG4": {
+  "drc": 0,
+  "devices": 510,
+  "match": true,
+  "c_flat": 565.3727799999998,
+  "c_hier": 560.61178,
+  "ncap": 1891
+ }
+}

@@ -1,0 +1,28 @@
+* leakage (post)
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/CLA4_TOP_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VCLK clk 0 PWL(0 0 1n 0 1.05n 1.8 2n 1.8 2.05n 0 3n 0 3.05n 1.8)
+Va0 a0 0 DC 1.8
+Va1 a1 0 DC 0
+Va2 a2 0 DC 1.8
+Va3 a3 0 DC 0
+Vb0 b0 0 DC 1.8
+Vb1 b1 0 DC 1.8
+Vb2 b2 0 DC 0
+Vb3 b3 0 DC 0
+Vcin cin 0 DC 1.8
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 cin clk s0 s1 s2 s3 cout vdd 0 CLA4_TOP_EXT
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 20p 45n
+meas tran ileak AVG i(VDD) FROM=40n TO=45n
+.endc
+.end

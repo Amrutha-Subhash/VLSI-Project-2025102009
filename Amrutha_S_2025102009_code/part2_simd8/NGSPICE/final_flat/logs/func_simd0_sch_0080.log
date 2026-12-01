@@ -1,0 +1,756 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * simd8_core vector test (sch) func_simd0_sch_0080
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0                                           0
+a1                                         1.8
+a2                                           0
+a3                                         1.8
+a4                                         1.8
+a5                                         1.8
+a6                                         1.8
+a7                                         1.8
+b0                                           0
+b1                                         1.8
+b2                                           0
+b3                                         1.8
+b4                                           0
+b5                                         1.8
+b6                                         1.8
+b7                                         1.8
+c0                                         1.8
+mode                                         0
+xdut.u0_pg0_x1                             1.8
+xdut.xu0_pg0_n1.nx                    0.037844
+xdut.u0_g0                         7.59159e-09
+xdut.u0_pg0_x2                             1.8
+xdut.xu0_pg0_n2.nx                 6.66767e-09
+xdut.u0_pg0_x3                             1.8
+xdut.xu0_pg0_n3.nx                 6.66767e-09
+xdut.u0_p0                         1.55935e-08
+xdut.xu0_pg0_n4.nx                 7.79674e-09
+xdut.u0_pg1_x1                     1.55935e-08
+xdut.xu0_pg1_n1.nx                 7.79674e-09
+xdut.u0_g1                                 1.8
+xdut.u0_pg1_x2                             1.8
+xdut.xu0_pg1_n2.nx                     1.41588
+xdut.u0_pg1_x3                             1.8
+xdut.xu0_pg1_n3.nx                     1.41588
+xdut.u0_p1                         1.55935e-08
+xdut.xu0_pg1_n4.nx                 7.79674e-09
+xdut.u0_pg2_x1                             1.8
+xdut.xu0_pg2_n1.nx                    0.037844
+xdut.u0_g2                         7.59159e-09
+xdut.u0_pg2_x2                             1.8
+xdut.xu0_pg2_n2.nx                 6.66767e-09
+xdut.u0_pg2_x3                             1.8
+xdut.xu0_pg2_n3.nx                 6.66767e-09
+xdut.u0_p2                         1.55935e-08
+xdut.xu0_pg2_n4.nx                 7.79674e-09
+xdut.u0_pg3_x1                     1.55935e-08
+xdut.xu0_pg3_n1.nx                 7.79674e-09
+xdut.u0_g3                                 1.8
+xdut.u0_pg3_x2                             1.8
+xdut.xu0_pg3_n2.nx                     1.41588
+xdut.u0_pg3_x3                             1.8
+xdut.xu0_pg3_n3.nx                     1.41588
+xdut.u0_p3                         1.55935e-08
+xdut.xu0_pg3_n4.nx                 7.79674e-09
+xdut.u0_sx0_x1                             1.8
+xdut.xu0_sx0_n1.nx                 6.66767e-09
+xdut.u0_sx0_x2                             1.8
+xdut.xu0_sx0_n2.nx                 6.66767e-09
+xdut.u0_sx0_x3                     1.55935e-08
+xdut.xu0_sx0_n3.nx                 7.79674e-09
+s0                                         1.8
+xdut.xu0_sx0_n4.nx                     1.41588
+xdut.sl_s0                          7.5916e-09
+xdut.u0_sx1_x1                             1.8
+xdut.u0_c1                         1.55935e-08
+xdut.xu0_sx1_n1.nx                    0.037844
+xdut.u0_sx1_x2                             1.8
+xdut.xu0_sx1_n2.nx                 6.66767e-09
+xdut.u0_sx1_x3                             1.8
+xdut.xu0_sx1_n3.nx                 6.66767e-09
+s1                                 1.55935e-08
+xdut.xu0_sx1_n4.nx                 7.79674e-09
+xdut.sl_s1                                 1.8
+xdut.u0_sx2_x1                             1.8
+xdut.u0_c2                                 1.8
+xdut.xu0_sx2_n1.nx                 6.66767e-09
+xdut.u0_sx2_x2                             1.8
+xdut.xu0_sx2_n2.nx                 6.66767e-09
+xdut.u0_sx2_x3                     1.55935e-08
+xdut.xu0_sx2_n3.nx                 7.79674e-09
+s2                                         1.8
+xdut.xu0_sx2_n4.nx                     1.41588
+xdut.sl_s2                          7.5916e-09
+xdut.u0_sx3_x1                             1.8
+xdut.u0_c3                         1.55935e-08
+xdut.xu0_sx3_n1.nx                    0.037844
+xdut.u0_sx3_x2                             1.8
+xdut.xu0_sx3_n2.nx                 6.66767e-09
+xdut.u0_sx3_x3                             1.8
+xdut.xu0_sx3_n3.nx                 6.66767e-09
+s3                                 1.55935e-08
+xdut.xu0_sx3_n4.nx                 7.79674e-09
+xdut.sl_s3                                 1.8
+xdut.u0_k_g10_gb                   7.59159e-09
+xdut.u0_k_g10_pg                           1.8
+xdut.xu0_k_g10_a.nx                   0.037844
+xdut.u0_k_g10                              1.8
+xdut.xu0_k_g10_o.nx                    1.41588
+xdut.u0_k_p10_nb                           1.8
+xdut.xu0_k_p10_a.nx                   0.037844
+xdut.u0_k_p10                      7.59159e-09
+xdut.u0_k_g32_gb                   7.59159e-09
+xdut.u0_k_g32_pg                           1.8
+xdut.xu0_k_g32_a.nx                   0.037844
+xdut.u0_k_g32                              1.8
+xdut.xu0_k_g32_o.nx                    1.41588
+xdut.u0_k_p32_nb                           1.8
+xdut.xu0_k_p32_a.nx                   0.037844
+xdut.u0_k_p32                      7.59159e-09
+xdut.u0_k_g20_gb                           1.8
+xdut.u0_k_g20_pg                           1.8
+xdut.xu0_k_g20_a.nx                6.66767e-09
+xdut.u0_k_g20                      1.55935e-08
+xdut.xu0_k_g20_o.nx                7.79674e-09
+xdut.u0_k_p20_nb                           1.8
+xdut.xu0_k_p20_a.nx                   0.037844
+xdut.u0_k_p20                      7.59159e-09
+xdut.u0_k_g30_gb                    7.5916e-09
+xdut.u0_k_g30_pg                           1.8
+xdut.xu0_k_g30_a.nx                6.66767e-09
+xdut.u0_k_g30                              1.8
+xdut.xu0_k_g30_o.nx                    1.41588
+xdut.u0_k_p30_nb                           1.8
+xdut.xu0_k_p30_a.nx                   0.037844
+xdut.u0_k_p30                      7.59159e-09
+xdut.u0_k_c1_gb                            1.8
+xdut.u0_k_c1_pg                            1.8
+xdut.xu0_k_c1_a.nx                     1.41588
+xdut.xu0_k_c1_o.nx                 7.79674e-09
+xdut.u0_k_c2_gb                     7.5916e-09
+xdut.u0_k_c2_pg                            1.8
+xdut.xu0_k_c2_a.nx                     1.41588
+xdut.xu0_k_c2_o.nx                     1.41588
+xdut.u0_k_c3_gb                            1.8
+xdut.u0_k_c3_pg                            1.8
+xdut.xu0_k_c3_a.nx                     1.41588
+xdut.xu0_k_c3_o.nx                 7.79674e-09
+xdut.u0_k_c4_gb                     7.5916e-09
+xdut.u0_k_c4_pg                            1.8
+xdut.xu0_k_c4_a.nx                     1.41588
+c4                                         1.8
+xdut.xu0_k_c4_o.nx                     1.41588
+xdut.u1_k_g10_gb                   7.59159e-09
+xdut.u1_g1                                 1.8
+xdut.u1_k_g10_pg                           1.8
+xdut.u1_p1                         1.55935e-08
+xdut.u1_g0                          7.5916e-09
+xdut.xu1_k_g10_a.nx                   0.037844
+xdut.u1_k_g10                              1.8
+xdut.xu1_k_g10_o.nx                    1.41588
+xdut.u1_k_p10_nb                           1.8
+xdut.u1_p0                                 1.8
+xdut.xu1_k_p10_a.nx                6.66767e-09
+xdut.u1_k_p10                       7.5916e-09
+xdut.u1_k_g32_gb                   7.59159e-09
+xdut.u1_g3                                 1.8
+xdut.u1_k_g32_pg                           1.8
+xdut.u1_p3                         1.55935e-08
+xdut.u1_g2                                 1.8
+xdut.xu1_k_g32_a.nx                6.66767e-09
+xdut.u1_k_g32                              1.8
+xdut.xu1_k_g32_o.nx                    1.41588
+xdut.u1_k_p32_nb                           1.8
+xdut.u1_p2                         1.55935e-08
+xdut.xu1_k_p32_a.nx                   0.037844
+xdut.u1_k_p32                      7.59159e-09
+xdut.u1_k_g20_gb                   7.59159e-09
+xdut.u1_k_g20_pg                           1.8
+xdut.xu1_k_g20_a.nx                6.66767e-09
+xdut.u1_k_g20                              1.8
+xdut.xu1_k_g20_o.nx                    1.41588
+xdut.u1_k_p20_nb                           1.8
+xdut.xu1_k_p20_a.nx                   0.037844
+xdut.u1_k_p20                      7.59159e-09
+xdut.u1_k_g30_gb                    7.5916e-09
+xdut.u1_k_g30_pg                           1.8
+xdut.xu1_k_g30_a.nx                6.66767e-09
+xdut.u1_k_g30                              1.8
+xdut.xu1_k_g30_o.nx                    1.41588
+xdut.u1_k_p30_nb                           1.8
+xdut.xu1_k_p30_a.nx                   0.037844
+xdut.u1_k_p30                      7.59159e-09
+xdut.u1_k_c1_gb                            1.8
+xdut.u1_k_c1_pg                    1.55935e-08
+xdut.c4g                                   1.8
+xdut.xu1_k_c1_a.nx                 7.79674e-09
+xdut.u1_c1                                 1.8
+xdut.xu1_k_c1_o.nx                 6.66767e-09
+xdut.u1_k_c2_gb                     7.5916e-09
+xdut.u1_k_c2_pg                            1.8
+xdut.xu1_k_c2_a.nx                     1.41588
+xdut.u1_c2                                 1.8
+xdut.xu1_k_c2_o.nx                     1.41588
+xdut.u1_k_c3_gb                     7.5916e-09
+xdut.u1_k_c3_pg                            1.8
+xdut.xu1_k_c3_a.nx                     1.41588
+xdut.u1_c3                                 1.8
+xdut.xu1_k_c3_o.nx                     1.41588
+xdut.u1_k_c4_gb                     7.5916e-09
+xdut.u1_k_c4_pg                            1.8
+xdut.xu1_k_c4_a.nx                     1.41588
+c8                                         1.8
+xdut.xu1_k_c4_o.nx                     1.41588
+xdut.cg_mb                                 1.8
+xdut.cg_x                          1.55935e-08
+xdut.xcg_n.nx                      7.79674e-09
+xdut.u1_pg0_x1                             1.8
+xdut.xu1_pg0_n1.nx                     1.41588
+xdut.u1_pg0_x2                     1.55935e-08
+xdut.xu1_pg0_n2.nx                 7.79674e-09
+xdut.u1_pg0_x3                             1.8
+xdut.xu1_pg0_n3.nx                 6.66767e-09
+xdut.xu1_pg0_n4.nx                 6.66767e-09
+xdut.u1_pg1_x1                     1.55935e-08
+xdut.xu1_pg1_n1.nx                 7.79674e-09
+xdut.u1_pg1_x2                             1.8
+xdut.xu1_pg1_n2.nx                     1.41588
+xdut.u1_pg1_x3                             1.8
+xdut.xu1_pg1_n3.nx                     1.41588
+xdut.xu1_pg1_n4.nx                 7.79674e-09
+xdut.u1_pg2_x1                     1.55935e-08
+xdut.xu1_pg2_n1.nx                 7.79674e-09
+xdut.u1_pg2_x2                             1.8
+xdut.xu1_pg2_n2.nx                     1.41588
+xdut.u1_pg2_x3                             1.8
+xdut.xu1_pg2_n3.nx                     1.41588
+xdut.xu1_pg2_n4.nx                 7.79674e-09
+xdut.u1_pg3_x1                     1.55935e-08
+xdut.xu1_pg3_n1.nx                 7.79674e-09
+xdut.u1_pg3_x2                             1.8
+xdut.xu1_pg3_n2.nx                     1.41588
+xdut.u1_pg3_x3                             1.8
+xdut.xu1_pg3_n3.nx                     1.41588
+xdut.xu1_pg3_n4.nx                 7.79674e-09
+xdut.u1_sx0_x1                     1.55935e-08
+xdut.xu1_sx0_n1.nx                 7.79674e-09
+xdut.u1_sx0_x2                             1.8
+xdut.xu1_sx0_n2.nx                     1.41588
+xdut.u1_sx0_x3                             1.8
+xdut.xu1_sx0_n3.nx                     1.41588
+s4                                 1.55935e-08
+xdut.xu1_sx0_n4.nx                 7.79674e-09
+xdut.sl_s4                                 1.8
+xdut.u1_sx1_x1                             1.8
+xdut.xu1_sx1_n1.nx                 6.66767e-09
+xdut.u1_sx1_x2                             1.8
+xdut.xu1_sx1_n2.nx                 6.66767e-09
+xdut.u1_sx1_x3                     1.55935e-08
+xdut.xu1_sx1_n3.nx                 7.79674e-09
+s5                                         1.8
+xdut.xu1_sx1_n4.nx                     1.41588
+xdut.sl_s5                          7.5916e-09
+xdut.u1_sx2_x1                             1.8
+xdut.xu1_sx2_n1.nx                 6.66767e-09
+xdut.u1_sx2_x2                             1.8
+xdut.xu1_sx2_n2.nx                 6.66767e-09
+xdut.u1_sx2_x3                     1.55935e-08
+xdut.xu1_sx2_n3.nx                 7.79674e-09
+s6                                         1.8
+xdut.xu1_sx2_n4.nx                     1.41588
+xdut.sl_s6                          7.5916e-09
+xdut.u1_sx3_x1                             1.8
+xdut.xu1_sx3_n1.nx                 6.66767e-09
+xdut.u1_sx3_x2                             1.8
+xdut.xu1_sx3_n2.nx                 6.66767e-09
+xdut.u1_sx3_x3                     1.55935e-08
+xdut.xu1_sx3_n3.nx                 7.79674e-09
+s7                                         1.8
+xdut.xu1_sx3_n4.nx                     1.41588
+xdut.sl_s7                         7.12264e-09
+vmode#branch                                 0
+vc0#branch                                   0
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -2.40799e-09
+
+ Reference value :  4.21400e-10
+ Reference value :  9.01400e-10
+ Reference value :  1.41140e-09
+ Reference value :  1.95640e-09
+ Reference value :  2.23250e-09
+ Reference value :  2.52750e-09
+ Reference value :  2.80750e-09
+ Reference value :  3.22750e-09
+ Reference value :  3.74250e-09
+ Reference value :  4.12250e-09
+ Reference value :  4.40250e-09
+ Reference value :  4.84750e-09
+ Reference value :  5.33250e-09
+ Reference value :  5.85250e-09
+ Reference value :  6.13750e-09
+ Reference value :  6.41250e-09
+ Reference value :  6.75250e-09
+ Reference value :  7.28250e-09
+ Reference value :  7.77250e-09
+ Reference value :  8.11750e-09
+ Reference value :  8.38250e-09
+ Reference value :  8.67750e-09
+ Reference value :  9.04250e-09
+ Reference value :  9.52250e-09
+ Reference value :  9.99250e-09
+ Reference value :  1.02425e-08
+ Reference value :  1.04975e-08
+ Reference value :  1.07725e-08
+ Reference value :  1.11375e-08
+ Reference value :  1.16075e-08
+ Reference value :  1.20175e-08
+ Reference value :  1.22775e-08
+ Reference value :  1.25725e-08
+ Reference value :  1.29325e-08
+ Reference value :  1.34825e-08
+ Reference value :  1.39375e-08
+ Reference value :  1.41675e-08
+ Reference value :  1.44075e-08
+ Reference value :  1.47025e-08
+ Reference value :  1.50675e-08
+ Reference value :  1.56025e-08
+ Reference value :  1.60425e-08
+ Reference value :  1.62875e-08
+ Reference value :  1.65575e-08
+ Reference value :  1.69125e-08
+ Reference value :  1.74375e-08
+ Reference value :  1.79675e-08
+ Reference value :  1.81825e-08
+ Reference value :  1.84625e-08
+ Reference value :  1.88075e-08
+ Reference value :  1.92975e-08
+ Reference value :  1.97675e-08
+ Reference value :  2.01275e-08
+ Reference value :  2.04175e-08
+ Reference value :  2.07325e-08
+ Reference value :  2.11675e-08
+ Reference value :  2.16725e-08
+ Reference value :  2.20525e-08
+ Reference value :  2.23175e-08
+ Reference value :  2.26425e-08
+ Reference value :  2.30225e-08
+ Reference value :  2.35025e-08
+ Reference value :  2.39765e-08
+ Reference value :  2.42125e-08
+ Reference value :  2.44575e-08
+ Reference value :  2.47675e-08
+ Reference value :  2.52125e-08
+ Reference value :  2.56725e-08
+ Reference value :  2.60575e-08
+ Reference value :  2.63225e-08
+ Reference value :  2.66025e-08
+ Reference value :  2.69525e-08
+ Reference value :  2.74675e-08
+ Reference value :  2.79675e-08
+ Reference value :  2.81925e-08
+ Reference value :  2.84525e-08
+ Reference value :  2.87375e-08
+ Reference value :  2.90775e-08
+ Reference value :  2.95575e-08
+ Reference value :  3.00025e-08
+ Reference value :  3.02775e-08
+ Reference value :  3.05175e-08
+ Reference value :  3.07925e-08
+ Reference value :  3.11375e-08
+ Reference value :  3.15825e-08
+ Reference value :  3.20255e-08
+ Reference value :  3.22675e-08
+ Reference value :  3.25225e-08
+ Reference value :  3.28725e-08
+ Reference value :  3.33325e-08
+ Reference value :  3.37625e-08
+ Reference value :  3.40975e-08
+ Reference value :  3.43875e-08
+ Reference value :  3.46875e-08
+ Reference value :  3.51225e-08
+ Reference value :  3.56825e-08
+ Reference value :  3.60575e-08
+ Reference value :  3.63075e-08
+ Reference value :  3.66075e-08
+ Reference value :  3.69925e-08
+ Reference value :  3.74425e-08
+ Reference value :  3.79675e-08
+ Reference value :  3.81975e-08
+ Reference value :  3.84525e-08
+ Reference value :  3.87425e-08
+ Reference value :  3.90625e-08
+ Reference value :  3.95325e-08
+ Reference value :  4.00212e-08
+ Reference value :  4.02675e-08
+ Reference value :  4.05425e-08
+ Reference value :  4.08975e-08
+ Reference value :  4.13575e-08
+ Reference value :  4.18725e-08
+ Reference value :  4.21675e-08
+ Reference value :  4.24275e-08
+ Reference value :  4.27425e-08
+ Reference value :  4.32075e-08
+ Reference value :  4.37775e-08
+ Reference value :  4.41175e-08
+ Reference value :  4.43725e-08
+ Reference value :  4.46675e-08
+ Reference value :  4.50375e-08
+ Reference value :  4.54975e-08
+ Reference value :  4.59765e-08
+ Reference value :  4.62425e-08
+ Reference value :  4.65275e-08
+ Reference value :  4.68825e-08
+ Reference value :  4.73325e-08
+ Reference value :  4.78375e-08
+ Reference value :  4.81425e-08
+ Reference value :  4.84375e-08
+ Reference value :  4.87025e-08
+ Reference value :  4.90075e-08
+ Reference value :  4.94875e-08
+ Reference value :  4.99755e-08
+ Reference value :  5.02575e-08
+ Reference value :  5.05175e-08
+ Reference value :  5.08225e-08
+ Reference value :  5.12875e-08
+ Reference value :  5.18475e-08
+ Reference value :  5.21475e-08
+ Reference value :  5.23725e-08
+ Reference value :  5.26575e-08
+ Reference value :  5.31575e-08
+ Reference value :  5.36675e-08
+ Reference value :  5.40625e-08
+ Reference value :  5.43025e-08
+ Reference value :  5.45825e-08
+ Reference value :  5.48775e-08
+ Reference value :  5.52275e-08
+ Reference value :  5.57325e-08
+ Reference value :  5.60925e-08
+ Reference value :  5.63425e-08
+ Reference value :  5.66275e-08
+ Reference value :  5.70575e-08
+ Reference value :  5.75475e-08
+ Reference value :  5.79975e-08
+ Reference value :  5.82325e-08
+ Reference value :  5.85075e-08
+ Reference value :  5.88625e-08
+ Reference value :  5.93575e-08
+ Reference value :  5.98575e-08
+ Reference value :  6.01525e-08
+ Reference value :  6.04025e-08
+ Reference value :  6.07125e-08
+ Reference value :  6.11425e-08
+ Reference value :  6.16775e-08
+ Reference value :  6.20675e-08
+ Reference value :  6.23425e-08
+ Reference value :  6.26225e-08
+ Reference value :  6.30175e-08
+ Reference value :  6.34975e-08
+ Reference value :  6.39325e-08
+ Reference value :  6.42025e-08
+ Reference value :  6.44675e-08
+ Reference value :  6.48225e-08
+ Reference value :  6.53425e-08
+ Reference value :  6.58275e-08
+ Reference value :  6.61375e-08
+ Reference value :  6.63625e-08
+ Reference value :  6.66525e-08
+ Reference value :  6.70875e-08
+ Reference value :  6.75825e-08
+ Reference value :  6.80250e-08
+ Reference value :  6.82625e-08
+ Reference value :  6.85625e-08
+ Reference value :  6.90125e-08
+ Reference value :  6.95275e-08
+ Reference value :  6.99755e-08
+ Reference value :  7.02275e-08
+ Reference value :  7.04775e-08
+ Reference value :  7.07925e-08
+ Reference value :  7.12075e-08
+ Reference value :  7.16975e-08
+ Reference value :  7.20775e-08
+ Reference value :  7.23475e-08
+ Reference value :  7.26475e-08
+ Reference value :  7.29775e-08
+ Reference value :  7.34825e-08
+ Reference value :  7.39713e-08
+ Reference value :  7.42225e-08
+ Reference value :  7.44775e-08
+ Reference value :  7.47775e-08
+ Reference value :  7.51775e-08
+ Reference value :  7.56675e-08
+ Reference value :  7.60825e-08
+ Reference value :  7.63525e-08
+ Reference value :  7.66525e-08
+ Reference value :  7.70975e-08
+ Reference value :  7.75725e-08
+ Reference value :  7.80125e-08
+ Reference value :  7.82775e-08
+ Reference value :  7.85425e-08
+ Reference value :  7.88525e-08
+ Reference value :  7.92825e-08
+ Reference value :  7.97325e-08
+ Reference value :  8.00725e-08
+ Reference value :  8.03225e-08
+ Reference value :  8.05975e-08
+ Reference value :  8.08975e-08
+ Reference value :  8.13325e-08
+ Reference value :  8.18175e-08
+ Reference value :  8.21625e-08
+ Reference value :  8.24675e-08
+ Reference value :  8.28375e-08
+ Reference value :  8.33175e-08
+ Reference value :  8.38075e-08
+ Reference value :  8.41225e-08
+ Reference value :  8.43825e-08
+ Reference value :  8.47025e-08
+ Reference value :  8.50525e-08
+ Reference value :  8.55225e-08
+ Reference value :  8.59765e-08
+ Reference value :  8.62475e-08
+ Reference value :  8.65125e-08
+ Reference value :  8.68375e-08
+ Reference value :  8.72975e-08
+ Reference value :  8.78075e-08
+ Reference value :  8.81075e-08
+ Reference value :  8.83425e-08
+ Reference value :  8.86325e-08
+ Reference value :  8.90125e-08
+ Reference value :  8.95125e-08
+ Reference value :  9.00025e-08
+ Reference value :  9.02575e-08
+ Reference value :  9.05125e-08
+ Reference value :  9.07875e-08
+ Reference value :  9.12425e-08
+ Reference value :  9.16975e-08
+ Reference value :  9.20875e-08
+ Reference value :  9.23625e-08
+ Reference value :  9.26625e-08
+ Reference value :  9.30275e-08
+ Reference value :  9.35225e-08
+ Reference value :  9.40025e-08
+ Reference value :  9.42325e-08
+ Reference value :  9.45075e-08
+ Reference value :  9.48325e-08
+ Reference value :  9.53225e-08
+ Reference value :  9.58225e-08
+ Reference value :  9.61525e-08
+ Reference value :  9.64225e-08
+ Reference value :  9.67575e-08
+ Reference value :  9.72275e-08
+ Reference value :  9.77625e-08
+ Reference value :  9.80925e-08
+ Reference value :  9.83175e-08
+ Reference value :  9.85975e-08
+ Reference value :  9.89275e-08
+ Reference value :  9.93825e-08
+ Reference value :  9.99025e-08
+ Reference value :  1.00203e-07
+ Reference value :  1.00448e-07
+ Reference value :  1.00758e-07
+ Reference value :  1.01238e-07
+ Reference value :  1.01703e-07
+ Reference value :  1.02058e-07
+ Reference value :  1.02313e-07
+ Reference value :  1.02578e-07
+ Reference value :  1.02878e-07
+ Reference value :  1.03323e-07
+ Reference value :  1.03793e-07
+ Reference value :  1.04118e-07
+ Reference value :  1.04398e-07
+ Reference value :  1.04673e-07
+ Reference value :  1.05113e-07
+ Reference value :  1.05593e-07
+ Reference value :  1.06013e-07
+ Reference value :  1.06258e-07
+ Reference value :  1.06553e-07
+ Reference value :  1.06913e-07
+ Reference value :  1.07398e-07
+ Reference value :  1.07868e-07
+ Reference value :  1.08163e-07
+ Reference value :  1.08443e-07
+ Reference value :  1.08738e-07
+ Reference value :  1.09113e-07
+ Reference value :  1.09593e-07
+ Reference value :  1.10027e-07
+ Reference value :  1.10288e-07
+ Reference value :  1.10593e-07
+ Reference value :  1.10938e-07
+ Reference value :  1.11453e-07
+ Reference value :  1.11975e-07
+ Reference value :  1.12263e-07
+ Reference value :  1.12538e-07
+ Reference value :  1.12863e-07
+ Reference value :  1.13283e-07
+ Reference value :  1.13798e-07
+ Reference value :  1.14133e-07
+ Reference value :  1.14403e-07
+ Reference value :  1.14703e-07
+ Reference value :  1.15118e-07
+ Reference value :  1.15633e-07
+ Reference value :  1.16048e-07
+ Reference value :  1.16323e-07
+ Reference value :  1.16668e-07
+ Reference value :  1.17143e-07
+ Reference value :  1.17663e-07
+ Reference value :  1.18068e-07
+ Reference value :  1.18318e-07
+ Reference value :  1.18588e-07
+ Reference value :  1.18933e-07
+ Reference value :  1.19433e-07
+ Reference value :  1.19938e-07
+ Reference value :  1.20213e-07
+ Reference value :  1.20458e-07
+ Reference value :  1.20733e-07
+ Reference value :  1.21073e-07
+ Reference value :  1.21533e-07
+ Reference value :  1.22013e-07
+ Reference value :  1.22283e-07
+ Reference value :  1.22568e-07
+ Reference value :  1.22883e-07
+ Reference value :  1.23403e-07
+ Reference value :  1.23968e-07
+ Reference value :  1.24243e-07
+ Reference value :  1.24538e-07
+ Reference value :  1.24953e-07
+ Reference value :  1.25463e-07
+ Reference value :  1.25992e-07
+ Reference value :  1.26243e-07
+ Reference value :  1.26478e-07
+ Reference value :  1.26773e-07
+ Reference value :  1.27243e-07
+ Reference value :  1.27748e-07
+ Reference value :  1.28113e-07
+ Reference value :  1.28358e-07
+ Reference value :  1.28638e-07
+ Reference value :  1.28973e-07
+ Reference value :  1.29503e-07
+ Reference value :  1.29987e-07
+ Reference value :  1.30243e-07
+ Reference value :  1.30518e-07
+ Reference value :  1.30833e-07
+ Reference value :  1.31353e-07
+ Reference value :  1.31878e-07
+ Reference value :  1.32173e-07
+ Reference value :  1.32468e-07
+ Reference value :  1.32808e-07
+ Reference value :  1.33308e-07
+ Reference value :  1.33808e-07
+ Reference value :  1.34143e-07
+ Reference value :  1.34408e-07
+ Reference value :  1.34718e-07
+ Reference value :  1.35098e-07
+ Reference value :  1.35608e-07
+ Reference value :  1.36027e-07
+ Reference value :  1.36288e-07
+ Reference value :  1.36568e-07
+ Reference value :  1.36858e-07
+ Reference value :  1.37293e-07
+ Reference value :  1.37788e-07
+ Reference value :  1.38128e-07
+ Reference value :  1.38388e-07
+ Reference value :  1.38698e-07
+ Reference value :  1.39043e-07
+ Reference value :  1.39523e-07
+ Reference value :  1.39983e-07
+ Reference value :  1.40253e-07
+ Reference value :  1.40523e-07
+ Reference value :  1.40998e-07
+ Reference value :  1.41498e-07
+ Reference value :  1.41976e-07
+ Reference value :  1.42218e-07
+ Reference value :  1.42483e-07
+ Reference value :  1.42778e-07
+ Reference value :  1.43178e-07
+ Reference value :  1.43683e-07
+ Reference value :  1.44073e-07
+ Reference value :  1.44368e-07
+ Reference value :  1.44708e-07
+ Reference value :  1.45128e-07
+ Reference value :  1.45618e-07
+ Reference value :  1.46032e-07
+ Reference value :  1.46323e-07
+ Reference value :  1.46608e-07
+ Reference value :  1.47038e-07
+ Reference value :  1.47528e-07
+ Reference value :  1.48002e-07
+ Reference value :  1.48258e-07
+ Reference value :  1.48538e-07
+ Reference value :  1.48833e-07
+ Reference value :  1.49298e-07
+ Reference value :  1.49808e-07
+ Reference value :  1.50113e-07
+ Reference value :  1.50388e-07
+ Reference value :  1.50733e-07
+ Reference value :  1.51293e-07
+ Reference value :  1.51833e-07
+ Reference value :  1.52163e-07
+ Reference value :  1.52428e-07
+ Reference value :  1.52723e-07
+ Reference value :  1.53073e-07
+ Reference value :  1.53573e-07
+ Reference value :  1.54025e-07
+ Reference value :  1.54283e-07
+ Reference value :  1.54608e-07
+ Reference value :  1.55068e-07
+ Reference value :  1.55578e-07
+ Reference value :  1.56018e-07
+ Reference value :  1.56288e-07
+ Reference value :  1.56563e-07
+ Reference value :  1.56933e-07
+ Reference value :  1.57418e-07
+ Reference value :  1.57878e-07
+ Reference value :  1.58158e-07
+ Reference value :  1.58423e-07
+ Reference value :  1.58783e-07
+ Reference value :  1.59248e-07
+ Reference value :  1.59743e-07
+ Reference value :  1.60098e-07
+ Reference value :  1.60378e-07
+ Reference value :  1.60688e-07
+ Reference value :  1.61108e-07
+ Reference value :  1.61693e-07
+No. of Data Rows : 32888
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

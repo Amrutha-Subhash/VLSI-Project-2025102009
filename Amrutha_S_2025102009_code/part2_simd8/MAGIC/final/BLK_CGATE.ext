@@ -1,0 +1,62 @@
+timestamp 1796115894
+version 
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use INV cg_o2 1 0 81 0 1 0
+use INV cg_o1 1 0 63 0 1 0
+use INV cg_o 1 0 45 0 1 0
+use NAND2 cg_n 1 0 18 0 1 0
+use INV cg_im 1 0 0 0 1 0
+node "cg" 2 525.034 57 41 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 156 114 205 92 0 0 0 0 0 0
+node "cy" 0 56.5589 21 50 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "cg_mb" 1 338.103 12 41 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 160 74 0 0 0 0 0 0
+node "mode" 0 82.4032 3 50 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "cg_x" 3 669.115 30 59 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 208 152 295 128 0 0 0 0 0 0
+node "gnd!" 1 537.12 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 920 246 0 0 0 0 0 0 0 0 0 0
+node "vdd!" 1 537.12 -16 90 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 920 246 0 0 0 0 0 0 0 0 0 0
+cap "cg_mb" "cg_x" 18.2115
+cap "cg" "cg_x" 45.123
+cap "cy" "cg_x" 10.44
+cap "mode" "cg_mb" 10.44
+cap "cy" "cg_mb" 11.1162
+cap "cg_im/Y" "cg_n/Y" 343.091
+cap "cg_im/vdd!" "cg_im/Y" 148.375
+cap "cg_im/gnd!" "cg_im/Y" 9.77341
+cap "cg_im/vdd!" "cg_o/Y" 222.634
+cap "cg_o/Y" "cg_n/Y" 154.659
+cap "cg_im/gnd!" "cg_o/Y" 108.054
+cap "cg_im/vdd!" "cg_n/Y" 27.2507
+cap "cg_im/gnd!" "cg_n/Y" -0.0711906
+cap "cg_im/A" "cg_im/Y" -10.1196
+cap "cg_n/A" "cg_im/Y" 106.583
+cap "cg_im/gnd!" "cg_im/A" -1.42109e-14
+cap "cg_n/A" "cg_n/Y" -10.4248
+cap "cg_im/gnd!" "cg_n/A" 0.148318
+cap "cg_im/vdd!" "cg_n/A" -0.142519
+cap "cg_o1/gnd!" "cg_o1/Y" 3.75214
+cap "cg_o1/vdd!" "cg_o2/A" 7.64706
+cap "cg_o1/vdd!" "cg_o1/Y" 0.00584645
+cap "cg_o2/A" "cg_o1/Y" -9.04271
+merge "cg_im/Y" "cg_n/B" -278.945 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -32 0 0 0 0 0 0 0 0
+merge "cg_n/B" "cg_mb"
+merge "cg_n/Y" "cg_o/A" -374.677 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -60 -64 0 0 0 0 0 0 0 0
+merge "cg_o/A" "cg_o1/A"
+merge "cg_o1/A" "cg_o2/A"
+merge "cg_o2/A" "cg_x"
+merge "cg_im/vdd!" "cg_n/vdd!" -2021.9 0 0 0 0 -1400 -456 0 0 0 0 0 0 0 0 -792 -278 0 0 0 0 0 0 0 0 0 0
+merge "cg_n/vdd!" "cg_o/vdd!"
+merge "cg_o/vdd!" "cg_o1/vdd!"
+merge "cg_o1/vdd!" "cg_o2/vdd!"
+merge "cg_o2/vdd!" "vdd!"
+merge "cg_o2/Y" "cg_o/Y" -362.973 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45 -48 0 0 0 0 0 0 0 0
+merge "cg_o/Y" "cg_o1/Y"
+merge "cg_o1/Y" "cg"
+merge "cg_im/gnd!" "cg_n/gnd!" -571.346 0 0 0 0 0 0 0 0 -1400 -456 0 0 0 0 -792 -278 0 0 0 0 0 0 0 0 0 0
+merge "cg_n/gnd!" "cg_o/gnd!"
+merge "cg_o/gnd!" "cg_o1/gnd!"
+merge "cg_o1/gnd!" "cg_o2/gnd!"
+merge "cg_o2/gnd!" "gnd!"
+merge "cg_im/A" "mode" -82.4032 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "cg_n/A" "cy" -113.816 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0

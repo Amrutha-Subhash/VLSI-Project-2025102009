@@ -1,0 +1,217 @@
+
+=== 1. leaf cells: paint, DRC, extract (23:47:21)
+===== INV width 18 pins {'A': 0, 'Y': 1}
+   DRCCOUNT INV 0
+   No errors found.
+===== NAND2 width 27 pins {'A': 0, 'Y': 1, 'B': 2}
+   DRCCOUNT NAND2 0
+   No errors found.
+===== TG width 36 pins {'EN': 0, 'A': 1, 'B': 2, 'ENB': 3}
+   DRCCOUNT TG 0
+   No errors found.
+
+=== 2. blocks + top: place, route, DRC, extract (23:47:21)
+BLK_INV    rows=1  18x108 lambda (1.6 x 9.7 um)  T=2 ext_T=2 caps=8
+     DRCCOUNT BLK_INV 0
+    ! No errors found.
+    ! Cell BLK_INV couldn't be read
+BLK_NAND2  rows=1  27x108 lambda (2.4 x 9.7 um)  T=4 ext_T=4 caps=15
+     DRCCOUNT BLK_NAND2 0
+    ! No errors found.
+    ! Cell BLK_NAND2 couldn't be read
+BLK_XOR2   rows=1  108x108 lambda (9.7 x 9.7 um)  T=16 ext_T=16 caps=38
+     DRCCOUNT BLK_XOR2 0
+    ! No errors found.
+    ! Cell BLK_XOR2 couldn't be read
+BLK_DFF    rows=1  234x108 lambda (21.1 x 9.7 um)  T=18 ext_T=18 caps=51
+     DRCCOUNT BLK_DFF 0
+    ! No errors found.
+    ! Cell BLK_DFF couldn't be read
+BLK_PG     rows=1  504x108 lambda (45.4 x 9.7 um)  T=72 ext_T=72 caps=180
+     DRCCOUNT BLK_PG 0
+    ! No errors found.
+    ! Cell BLK_PG couldn't be read
+BLK_CARRY  rows=1  756x108 lambda (68.0 x 9.7 um)  T=104 ext_T=104 caps=451
+     DRCCOUNT BLK_CARRY 0
+    ! No errors found.
+    ! Cell BLK_CARRY couldn't be read
+BLK_SUM    rows=1  432x108 lambda (38.9 x 9.7 um)  T=64 ext_T=64 caps=152
+     DRCCOUNT BLK_SUM 0
+    ! No errors found.
+    ! Cell BLK_SUM couldn't be read
+CLA4_CORE  rows=2  1008x216 lambda (90.7 x 19.4 um)  T=248 ext_T=248 caps=929
+     DRCCOUNT CLA4_CORE 0
+    ! No errors found.
+    ! Cell CLA4_CORE couldn't be read
+CLA4_TOP   rows=4  1350x468 lambda (121.5 x 42.1 um)  T=500 ext_T=500 caps=2072
+     DRCCOUNT CLA4_TOP 0
+    ! No errors found.
+    ! Cell CLA4_TOP couldn't be read
+
+=== 3. extracted devices vs schematic (23:47:22)
+BLK_INV    schematic   2 devices, layout   2 devices : MATCH
+BLK_NAND2  schematic   4 devices, layout   4 devices : MATCH
+BLK_XOR2   schematic  16 devices, layout  16 devices : MATCH
+BLK_DFF    schematic  18 devices, layout  18 devices : MATCH
+BLK_PG     schematic  72 devices, layout  72 devices : MATCH
+BLK_CARRY  schematic 104 devices, layout 104 devices : MATCH
+BLK_SUM    schematic  64 devices, layout  64 devices : MATCH
+CLA4_CORE  schematic 248 devices, layout 248 devices : MATCH
+CLA4_TOP   schematic 500 devices, layout 500 devices : MATCH
+
+=== 4. flat DRC + flat extraction (23:47:22)
+BLK_INV    flat DRC 0 |   2 devices, schematic MATCH | C flat 2.5 fF, hierarchical 2.5 fF (+0.0 %)
+BLK_NAND2  flat DRC 0 |   4 devices, schematic MATCH | C flat 3.5 fF, hierarchical 3.5 fF (+0.0 %)
+BLK_XOR2   flat DRC 0 |  16 devices, schematic MATCH | C flat 14.6 fF, hierarchical 14.6 fF (+0.3 %)
+BLK_DFF    flat DRC 0 |  18 devices, schematic MATCH | C flat 31.0 fF, hierarchical 31.0 fF (+0.2 %)
+BLK_PG     flat DRC 0 |  72 devices, schematic MATCH | C flat 67.1 fF, hierarchical 67.0 fF (+0.1 %)
+BLK_CARRY  flat DRC 0 | 104 devices, schematic MATCH | C flat 116.2 fF, hierarchical 115.8 fF (+0.3 %)
+BLK_SUM    flat DRC 0 |  64 devices, schematic MATCH | C flat 57.5 fF, hierarchical 57.4 fF (+0.2 %)
+CLA4_CORE  flat DRC 0 | 248 devices, schematic MATCH | C flat 274.5 fF, hierarchical 271.2 fF (+1.2 %)
+CLA4_TOP   flat DRC 0 | 500 devices, schematic MATCH | C flat 780.3 fF, hierarchical 773.7 fF (+0.8 %)
+
+=== 5. schematic library cells.lib (23:47:22)
+wrote /tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Part1_CLA4/NGSPICE/final/cells.lib
+
+=== 6. floor-plan image (23:47:22)
+images written to /tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Part1_CLA4/MAGIC/final/images
+
+=== 7. copy schematic library and flat netlists into NGSPICE/final_flat (23:47:33)
+
+=== 8. Q4 flip-flop (23:47:33)
+sch  tcq rise/fall 141.7/98.5 ps | tsu(10%) 52.7/65.6 ps (fail 43.0/23.4) | thold(10%) -8.3/-7.3 ps (fail -16.1/-36.1)
+post tcq rise/fall 216.3/164.2 ps | tsu(10%) 95.3/127.7 ps (fail 64.5/40.6) | thold(10%) -12.7/3.9 ps (fail -27.8/-51.8)
+
+=== 9. Q3/Q5 blocks (23:49:33)
+BLK_INV    sch       2 steps, 0 errors, tpLH 31.3 ps, tpHL 27.4 ps
+BLK_INV    post      2 steps, 0 errors, tpLH 39.6 ps, tpHL 35.1 ps
+BLK_NAND2  sch      12 steps, 0 errors, tpLH 47.1 ps, tpHL 30.2 ps
+BLK_NAND2  post     12 steps, 0 errors, tpLH 62.2 ps, tpHL 41.0 ps
+BLK_XOR2   sch      12 steps, 0 errors, tpLH 150.3 ps, tpHL 139.5 ps
+BLK_XOR2   post     12 steps, 0 errors, tpLH 204.1 ps, tpHL 191.1 ps
+BLK_PG     sch     510 steps, 0 errors, tpLH 167.7 ps, tpHL 156.4 ps
+BLK_PG     post    510 steps, 0 errors, tpLH 223.5 ps, tpHL 209.3 ps
+BLK_CARRY  sch    1022 steps, 0 errors, tpLH 279.7 ps, tpHL 304.1 ps
+BLK_CARRY  post   1022 steps, 0 errors, tpLH 394.9 ps, tpHL 428.5 ps
+BLK_SUM    sch     510 steps, 0 errors, tpLH 151.2 ps, tpHL 140.7 ps
+BLK_SUM    post    510 steps, 0 errors, tpLH 205.4 ps, tpHL 192.2 ps
+
+=== 10. Q9 search on the adder core (~30 min) (23:52:48)
+sch  truth 0/1022 errors | search errors 0 | C0-path max 240.0 ps | tpd,max 647.9 ps  (s3 fall, A=1101 B=0001 C0=0 -> A=0110 B=1001 C0=1)
+post truth 0/1022 errors | search errors 0 | C0-path max 336.4 ps | tpd,max 887.4 ps  (s3 fall, A=1101 B=1001 C0=0 -> A=0000 B=1111 C0=1)
+
+=== 11. Q6/Q8/Q10 complete circuit (00:23:17)
+sch  func errors 0 | clk->D max 781 ps | Tmin(sim) 827 ps (1209 MHz) | formula 706 ps (1416 MHz, errors there: 19) | P(crit) 2281.3 uW  P(rnd) 2948.6 uW at 1151 MHz | PDP 1477.9 fJ
+post func errors 0 | clk->D max 1151 ps | Tmin(sim) 1228 ps (815 MHz) | formula 1019 ps (981 MHz, errors there: 30) | P(crit) 2550.1 uW  P(rnd) 3130.4 uW at 776 MHz | PDP 2262.9 fJ
+
+=== 12. Q9 annotated plot, Q10 formula, Q11 power (00:36:56)
+sch  tpd,max(C0) 240.0 ps (s3_lh) | formula fmax 3352 MHz: 64 output-bit errors, P 6.126 mW, PDP 1.470 pJ | at 1151 MHz: P 2.281 mW, PDP 0.548 pJ
+post tpd,max(C0) 336.4 ps (s1_lh) | formula fmax 2136 MHz: 67 output-bit errors, P 6.557 mW, PDP 2.206 pJ | at 776 MHz: P 2.550 mW, PDP 0.858 pJ
+
+=== 13. leakage (00:37:27)
+sch  leakage power 22.7 to 26.2 nW
+post leakage power 54.6 to 84.2 nW
+
+=== 14. DRC transcripts + independent re-extraction (00:37:40)
+Logs in /tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Part1_CLA4/evidence/drc_logs, extracted netlists in /tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Part1_CLA4/evidence/extraction
+
+=== 15. re-extraction vs simulated netlists (00:37:41)
+cell            M   PMOS   NMOS      C  fresh extraction == simulated netlist
+BLK_INV         2      1      1      8  IDENTICAL
+BLK_NAND2       4      2      2     15  IDENTICAL
+BLK_XOR2       16      8      8     38  IDENTICAL
+BLK_DFF        18      9      9     51  IDENTICAL
+BLK_PG         72     36     36    180  IDENTICAL
+BLK_CARRY     104     52     52    451  IDENTICAL
+BLK_SUM        64     32     32    152  IDENTICAL
+CLA4_CORE     248    124    124    929  IDENTICAL
+CLA4_TOP      500    250    250   2073  IDENTICAL
+ALL IDENTICAL
+
+=== 16. recompute every derived number (00:37:41)
+== Q4 flip-flop: values used = worse of rising/falling ==
+PASS sch tcq = max(tcq_rise, tcq_fall)                              report=1.41711e-10  recomputed=1.41711e-10 
+PASS sch tsetup = max(tsu10_rise, tsu10_fall)                       report=6.5625e-11   recomputed=6.5625e-11  
+PASS sch thold = max(th10_rise, th10_fall)                          report=-7.32422e-12 recomputed=-7.32422e-12
+PASS sch tcq_rise vs NGSPICE log                                    report=1.41711e-10  recomputed=1.41711e-10 
+PASS sch tcq_fall vs NGSPICE log                                    report=9.8474e-11   recomputed=9.8474e-11  
+PASS sch top.json uses the same tcq/tsetup/thold                    report=2.00012e-10  recomputed=2.00012e-10 
+PASS post tcq = max(tcq_rise, tcq_fall)                             report=2.16321e-10  recomputed=2.16321e-10 
+PASS post tsetup = max(tsu10_rise, tsu10_fall)                      report=1.27734e-10  recomputed=1.27734e-10 
+PASS post thold = max(th10_rise, th10_fall)                         report=3.90625e-12  recomputed=3.90625e-12 
+PASS post tcq_rise vs NGSPICE log                                   report=2.16321e-10  recomputed=2.16321e-10 
+PASS post tcq_fall vs NGSPICE log                                   report=1.64193e-10  recomputed=1.64193e-10 
+PASS post top.json uses the same tcq/tsetup/thold                   report=3.47962e-10  recomputed=3.47962e-10 
+== Q9 critical path: each delay vs its .meas line; tpd,max = max ==
+PASS sch s0_hl vs core_sch_c0path.log                               report=1.36771e-10  recomputed=1.36771e-10 
+PASS sch s0_lh vs core_sch_c0path.log                               report=1.46443e-10  recomputed=1.46443e-10 
+PASS sch s1_hl vs core_sch_c0path.log                               report=2.37175e-10  recomputed=2.37175e-10 
+PASS sch s1_lh vs core_sch_c0path.log                               report=2.39868e-10  recomputed=2.39868e-10 
+PASS sch s2_hl vs core_sch_c0path.log                               report=2.36704e-10  recomputed=2.36704e-10 
+PASS sch s2_lh vs core_sch_c0path.log                               report=2.40008e-10  recomputed=2.40008e-10 
+PASS sch s3_hl vs core_sch_c0path.log                               report=2.36844e-10  recomputed=2.36844e-10 
+PASS sch s3_lh vs core_sch_c0path.log                               report=2.40028e-10  recomputed=2.40028e-10 
+PASS sch c4_lh vs core_sch_c0path.log                               report=5.57046e-11  recomputed=5.57046e-11 
+PASS sch c4_hl vs core_sch_c0path.log                               report=5.91919e-11  recomputed=5.91919e-11 
+PASS sch tpd,max = max over both C0 edges                           report=2.40028e-10  recomputed=2.40028e-10 
+PASS sch tpd used in Q10/Q11 = Q9 value                             report=2.40028e-10  recomputed=2.40028e-10 
+     sch: slowest on C0 RISING edge only = 237.2 ps (s1_hl); on FALLING edge = 240.0 ps
+PASS post s0_hl vs core_post_c0path.log                             report=1.92539e-10  recomputed=1.92539e-10 
+PASS post s0_lh vs core_post_c0path.log                             report=2.03569e-10  recomputed=2.03569e-10 
+PASS post s1_hl vs core_post_c0path.log                             report=3.30511e-10  recomputed=3.30511e-10 
+PASS post s1_lh vs core_post_c0path.log                             report=3.36435e-10  recomputed=3.36435e-10 
+PASS post s2_hl vs core_post_c0path.log                             report=3.26694e-10  recomputed=3.26694e-10 
+PASS post s2_lh vs core_post_c0path.log                             report=3.34335e-10  recomputed=3.34335e-10 
+PASS post s3_hl vs core_post_c0path.log                             report=3.2624e-10   recomputed=3.2624e-10  
+PASS post s3_lh vs core_post_c0path.log                             report=3.33252e-10  recomputed=3.33252e-10 
+PASS post c4_lh vs core_post_c0path.log                             report=8.19503e-11  recomputed=8.19503e-11 
+PASS post c4_hl vs core_post_c0path.log                             report=8.69051e-11  recomputed=8.69051e-11 
+PASS post tpd,max = max over both C0 edges                          report=3.36435e-10  recomputed=3.36435e-10 
+PASS post tpd used in Q10/Q11 = Q9 value                            report=3.36435e-10  recomputed=3.36435e-10 
+     post: slowest on C0 RISING edge only = 330.5 ps (s1_hl); on FALLING edge = 336.4 ps
+== Q10 formula fmax = 1/(tpd,max + tsetup + thold) ==
+PASS sch t_formula_hint = tpd+tsu+th                                report=2.98329e-10  recomputed=2.98329e-10 
+PASS sch fmax_formula_hint = 1/T                                    report=3.35201e+09  recomputed=3.35201e+09 
+PASS sch fmax_sim = 1/tmin_sim                                      report=1.20862e+09  recomputed=1.20862e+09 
+PASS sch t_op = 1.05 * tmin_sim (5 % period margin)                 report=8.68762e-10  recomputed=8.68762e-10 
+PASS sch t_op = 1/f_op                                              report=8.68762e-10  recomputed=8.68762e-10 
+PASS post t_formula_hint = tpd+tsu+th                               report=4.68076e-10  recomputed=4.68076e-10 
+PASS post fmax_formula_hint = 1/T                                   report=2.13641e+09  recomputed=2.13641e+09 
+PASS post fmax_sim = 1/tmin_sim                                     report=8.14638e+08  recomputed=8.14638e+08 
+PASS post t_op = 1.05 * tmin_sim (5 % period margin)                report=1.28892e-09  recomputed=1.28892e-09 
+PASS post t_op = 1/f_op                                             report=1.28892e-09  recomputed=1.28892e-09 
+== Q11 power: Pavg = -VDD * integral(i(VDD))/(T2-T1); PDP = Pavg * tpd,max ==
+PASS sch T2-T1 = 10 clock periods (formula f)                       report=2.98329e-09  recomputed=2.98329e-09 
+PASS sch q_formula_hint vs NGSPICE qvdd                             report=-1.01536e-11 recomputed=-1.01536e-11
+PASS sch P at formula fmax                                          report=0.00612629   recomputed=0.00612629  
+PASS sch PDP at formula fmax                                        report=1.47048e-12  recomputed=1.47048e-12 
+PASS sch T2-T1 = 10 clock periods (f_op)                            report=8.68762e-09  recomputed=8.68762e-09 
+PASS sch q_op vs NGSPICE qvdd                                       report=-1.10105e-11 recomputed=-1.10105e-11
+PASS sch P at f_op (outputs toggling)                               report=0.00228128   recomputed=0.00228128  
+PASS sch PDP at f_op                                                report=5.47571e-13  recomputed=5.47571e-13 
+PASS post T2-T1 = 10 clock periods (formula f)                      report=4.68076e-09  recomputed=4.68076e-09 
+PASS post q_formula_hint vs NGSPICE qvdd                            report=-1.70509e-11 recomputed=-1.70509e-11
+PASS post P at formula fmax                                         report=0.00655698   recomputed=0.00655698  
+PASS post PDP at formula fmax                                       report=2.206e-12    recomputed=2.206e-12   
+PASS post T2-T1 = 10 clock periods (f_op)                           report=1.28892e-08  recomputed=1.28892e-08 
+PASS post q_op vs NGSPICE qvdd                                      report=-1.82603e-11 recomputed=-1.82603e-11
+PASS post P at f_op (outputs toggling)                              report=0.00255009   recomputed=0.00255009  
+PASS post PDP at f_op                                               report=8.5794e-13   recomputed=8.5794e-13  
+== Pass/fail functional counts ==
+     sch: func errors 0 / 16 vectors; errors at formula fmax 64; at f_op 0; random at f_op 0; core truth errors 0
+     post: func errors 0 / 16 vectors; errors at formula fmax 67; at f_op 0; random at f_op 0; core truth errors 0
+
+0 FAILED checks
+
+=== 17. report (00:37:41)
+/tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Report/part1/figs.py:88: SyntaxWarning: "\;" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\;"? A raw string is also an option.
+  ax.text(-0.3, 3.0, 'blue: $(G,P)=(G_h+P_hG_l,\;P_hP_l)$', fontsize=7.5, color='#234')
+figures in /tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Report/part1/fig
+wrote /tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Report/part1/part1_report.pdf
+
+=== done: /tmp/claude-1000/-home-as-VLSI-PROJECT-Part1-CLA4/fca26dfd-4572-4ba7-9239-c812b72348bf/scratchpad/repro/pkg/Amrutha_S_2025102009_Part1.pdf (00:37:46)
+
+real	50m25.611s
+user	223m10.936s
+sys	46m51.368s
+EXIT 0

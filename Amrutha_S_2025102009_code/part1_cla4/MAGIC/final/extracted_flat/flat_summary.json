@@ -1,0 +1,74 @@
+{
+ "BLK_INV": {
+  "drc": 0,
+  "devices": 2,
+  "match": true,
+  "c_flat": 2.47717,
+  "c_hier": 2.47717,
+  "ncap": 8
+ },
+ "BLK_NAND2": {
+  "drc": 0,
+  "devices": 4,
+  "match": true,
+  "c_flat": 3.48036,
+  "c_hier": 3.48036,
+  "ncap": 15
+ },
+ "BLK_XOR2": {
+  "drc": 0,
+  "devices": 16,
+  "match": true,
+  "c_flat": 14.615610000000004,
+  "c_hier": 14.576360000000001,
+  "ncap": 38
+ },
+ "BLK_DFF": {
+  "drc": 0,
+  "devices": 18,
+  "match": true,
+  "c_flat": 31.021259999999998,
+  "c_hier": 30.96823,
+  "ncap": 51
+ },
+ "BLK_PG": {
+  "drc": 0,
+  "devices": 72,
+  "match": true,
+  "c_flat": 67.08078000000002,
+  "c_hier": 66.98621,
+  "ncap": 180
+ },
+ "BLK_CARRY": {
+  "drc": 0,
+  "devices": 104,
+  "match": true,
+  "c_flat": 116.21842999999997,
+  "c_hier": 115.81311,
+  "ncap": 451
+ },
+ "BLK_SUM": {
+  "drc": 0,
+  "devices": 64,
+  "match": true,
+  "c_flat": 57.455330000000004,
+  "c_hier": 57.36857,
+  "ncap": 152
+ },
+ "CLA4_CORE": {
+  "drc": 0,
+  "devices": 248,
+  "match": true,
+  "c_flat": 274.45500999999996,
+  "c_hier": 271.21962,
+  "ncap": 929
+ },
+ "CLA4_TOP": {
+  "drc": 0,
+  "devices": 500,
+  "match": true,
+  "c_flat": 780.25237,
+  "c_hier": 773.69065,
+  "ncap": 2073
+ }
+}

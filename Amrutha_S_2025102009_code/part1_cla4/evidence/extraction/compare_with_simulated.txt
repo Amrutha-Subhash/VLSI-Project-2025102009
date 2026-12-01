@@ -1,0 +1,11 @@
+cell            M   PMOS   NMOS      C  fresh extraction == simulated netlist
+BLK_INV         2      1      1      8  IDENTICAL
+BLK_NAND2       4      2      2     15  IDENTICAL
+BLK_XOR2       16      8      8     38  IDENTICAL
+BLK_DFF        18      9      9     51  IDENTICAL
+BLK_PG         72     36     36    180  IDENTICAL
+BLK_CARRY     104     52     52    451  IDENTICAL
+BLK_SUM        64     32     32    152  IDENTICAL
+CLA4_CORE     248    124    124    929  IDENTICAL
+CLA4_TOP      500    250    250   2073  IDENTICAL
+ALL IDENTICAL

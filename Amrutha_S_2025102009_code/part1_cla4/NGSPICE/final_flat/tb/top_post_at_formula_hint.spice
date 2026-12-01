@@ -1,0 +1,34 @@
+* CLA4 top (post) T=0.4681ns top_post_at_formula_hint
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/CLA4_TOP_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VCLK clk 0 PULSE(0 1.8 0.443076n 50p 50p 0.184038n 0.468076n)
+Va0 a0 0 PWL(0 1.8 9.51898n 1.8 )
+Va1 a1 0 PWL(0 1.8 9.51898n 1.8 )
+Va2 a2 0 PWL(0 1.8 9.51898n 1.8 )
+Va3 a3 0 PWL(0 1.8 9.51898n 1.8 )
+Vb0 b0 0 PWL(0 0 9.51898n 0 )
+Vb1 b1 0 PWL(0 0 9.51898n 0 )
+Vb2 b2 0 PWL(0 0 9.51898n 0 )
+Vb3 b3 0 PWL(0 0 9.51898n 0 )
+Vcin cin 0 PWL(0 0 0.677113n 0 0.727113n 1.8 1.14519n 1.8 1.19519n 0 1.61326n 0 1.66326n 1.8 2.08134n 1.8 
++ 2.13134n 0 2.54942n 0 2.59942n 1.8 3.01749n 1.8 3.06749n 0 3.48557n 0 3.53557n 1.8 3.95364n 1.8 4.00364n 0 
++ 4.42172n 0 4.47172n 1.8 4.88979n 1.8 4.93979n 0 5.35787n 0 5.40787n 1.8 5.82595n 1.8 5.87595n 0 6.29402n 0 
++ 6.34402n 1.8 6.7621n 1.8 6.8121n 0 9.51898n 0 )
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 cin clk s0 s1 s2 s3 cout vdd 0 CLA4_TOP_EXT
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 2p 8.51898n
+linearize v(s0) v(s1) v(s2) v(s3) v(cout)
+set wr_singlescale
+set wr_vecnames
+wrdata data/top_post_at_formula_hint.txt v(s0) v(s1) v(s2) v(s3) v(cout)
+.endc
+.end

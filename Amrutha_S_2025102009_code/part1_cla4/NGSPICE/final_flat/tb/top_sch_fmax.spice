@@ -1,0 +1,37 @@
+* CLA4 top (sch) T=0.8688ns top_sch_fmax
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VCLK clk 0 PULSE(0 1.8 0.843762n 50p 50p 0.384381n 0.868762n)
+Va0 a0 0 PWL(0 1.8 16.8115n 1.8 )
+Va1 a1 0 PWL(0 1.8 16.8115n 1.8 )
+Va2 a2 0 PWL(0 1.8 16.8115n 1.8 )
+Va3 a3 0 PWL(0 1.8 16.8115n 1.8 )
+Vb0 b0 0 PWL(0 0 16.8115n 0 )
+Vb1 b1 0 PWL(0 0 16.8115n 0 )
+Vb2 b2 0 PWL(0 0 16.8115n 0 )
+Vb3 b3 0 PWL(0 0 16.8115n 0 )
+Vcin cin 0 PWL(0 0 1.27814n 0 1.32814n 1.8 2.14691n 1.8 2.19691n 0 3.01567n 0 3.06567n 1.8 3.88443n 1.8 
++ 3.93443n 0 4.75319n 0 4.80319n 1.8 5.62195n 1.8 5.67195n 0 6.49072n 0 6.54072n 1.8 7.35948n 1.8 7.40948n 0 
++ 8.22824n 0 8.27824n 1.8 9.097n 1.8 9.147n 0 9.96577n 0 10.0158n 1.8 10.8345n 1.8 10.8845n 0 11.7033n 0 
++ 11.7533n 1.8 12.5721n 1.8 12.6221n 0 16.8115n 0 )
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 cin clk s0 s1 s2 s3 cout vdd 0 CLA4_TOP
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 2p 15.8115n
+meas tran qvdd INTEG i(VDD) FROM=2.60629n TO=11.2939n
+set curplottitle="Amrutha-S-2025102009-Q6-fmax-at-fmax"
+hardcopy plots/top_sch_fmax.ps v(clk)+12.5 v(cin)+10 v(cout)+7.5 v(s3)+5 v(s1)+2.5 v(s0)
+linearize v(s0) v(s1) v(s2) v(s3) v(cout)
+set wr_singlescale
+set wr_vecnames
+wrdata data/top_sch_fmax.txt v(s0) v(s1) v(s2) v(s3) v(cout)
+.endc
+.end

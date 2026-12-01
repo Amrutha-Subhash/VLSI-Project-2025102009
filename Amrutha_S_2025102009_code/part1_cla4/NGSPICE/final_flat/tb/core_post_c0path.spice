@@ -1,0 +1,44 @@
+* CLA4 core critical path, A=1111 B=0000 C0 toggling (post)
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/CLA4_CORE_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VA0 a0 0 DC 1.8
+VB0 b0 0 DC 0
+VA1 a1 0 DC 1.8
+VB1 b1 0 DC 0
+VA2 a2 0 DC 1.8
+VB2 b2 0 DC 0
+VA3 a3 0 DC 1.8
+VB3 b3 0 DC 0
+VC0 c0 0 PULSE(0 1.8 1.975n 50p 50p 1.95n 4n)
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 c0 s0 s1 s2 s3 c4 vdd 0 CLA4_CORE_EXT
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 1p 6n
+meas tran s0_hl TRIG v(c0) VAL=0.9 RISE=1 TARG v(s0) VAL=0.9 FALL=1
+meas tran s0_lh TRIG v(c0) VAL=0.9 FALL=1 TARG v(s0) VAL=0.9 RISE=1
+meas tran s1_hl TRIG v(c0) VAL=0.9 RISE=1 TARG v(s1) VAL=0.9 FALL=1
+meas tran s1_lh TRIG v(c0) VAL=0.9 FALL=1 TARG v(s1) VAL=0.9 RISE=1
+meas tran s2_hl TRIG v(c0) VAL=0.9 RISE=1 TARG v(s2) VAL=0.9 FALL=1
+meas tran s2_lh TRIG v(c0) VAL=0.9 FALL=1 TARG v(s2) VAL=0.9 RISE=1
+meas tran s3_hl TRIG v(c0) VAL=0.9 RISE=1 TARG v(s3) VAL=0.9 FALL=1
+meas tran s3_lh TRIG v(c0) VAL=0.9 FALL=1 TARG v(s3) VAL=0.9 RISE=1
+meas tran c4_lh TRIG v(c0) VAL=0.9 RISE=1 TARG v(c4) VAL=0.9 RISE=1
+meas tran c4_hl TRIG v(c0) VAL=0.9 FALL=1 TARG v(c4) VAL=0.9 FALL=1
+set curplottitle="Amrutha-S-2025102009-Q9-post-critical-C0"
+hardcopy plots/core_post_c0path.ps v(c0)+10 v(c4)+8 v(s0)+6 v(s1)+4 v(s2)+2 v(s3)
+set curplottitle="Amrutha-S-2025102009-Q9-post-critical-C0-zoom"
+hardcopy plots/core_post_c0path_zoom.ps v(c0) v(c4) v(s0) v(s1) v(s2) v(s3) xlimit 1.9n 2.7n
+linearize v(c0) v(c4) v(s0) v(s1) v(s2) v(s3)
+set wr_singlescale
+set wr_vecnames
+wrdata data/core_post_c0path.txt v(c0) v(c4) v(s0) v(s1) v(s2) v(s3)
+.endc
+.end

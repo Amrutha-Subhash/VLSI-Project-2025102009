@@ -1,0 +1,81 @@
+Clean re-run of reproduce_part1.sh on a copy of this package, 2026-11-15 23:47 to 2026-11-16 00:37 (IST).
+Fedora 43, MAGIC 8.3.651, ngspice-47. Exit status 0, wall time 50 min 26 s; audit: 0 FAILED checks.
+
+Comparison of the re-run output with the files in this package:
+
+== .mag files, timestamp lines ignored
+identical  BLK_CARRY.mag
+identical  BLK_DFF.mag
+identical  BLK_INV.mag
+identical  BLK_NAND2.mag
+identical  BLK_PG.mag
+identical  BLK_SUM.mag
+identical  BLK_XOR2.mag
+identical  CLA4_CORE.mag
+identical  CLA4_TOP.mag
+identical  INV.mag
+identical  NAND2.mag
+identical  TG.mag
+
+== results/*.json (byte comparison)
+identical  blocks.json
+identical  core.json
+identical  dff.json
+identical  leak.json
+identical  top.json
+
+== netlists compared as device multisets (compare_netlists.py; MAGIC writes capacitors in a run-dependent order)
+NGSPICE/final_flat/post: SAME 557 BLK_CARRY_post.spice
+NGSPICE/final_flat/post: SAME 71 BLK_DFF_post.spice
+NGSPICE/final_flat/post: SAME 12 BLK_INV_post.spice
+NGSPICE/final_flat/post: SAME 21 BLK_NAND2_post.spice
+NGSPICE/final_flat/post: SAME 254 BLK_PG_post.spice
+NGSPICE/final_flat/post: SAME 218 BLK_SUM_post.spice
+NGSPICE/final_flat/post: SAME 56 BLK_XOR2_post.spice
+NGSPICE/final_flat/post: SAME 1179 CLA4_CORE_post.spice
+NGSPICE/final_flat/post: SAME 2575 CLA4_TOP_post.spice
+MAGIC/final/extracted_flat: SAME 557 BLK_CARRY_sub.spice
+MAGIC/final/extracted_flat: SAME 71 BLK_DFF_sub.spice
+MAGIC/final/extracted_flat: SAME 12 BLK_INV_sub.spice
+MAGIC/final/extracted_flat: SAME 21 BLK_NAND2_sub.spice
+MAGIC/final/extracted_flat: SAME 254 BLK_PG_sub.spice
+MAGIC/final/extracted_flat: SAME 218 BLK_SUM_sub.spice
+MAGIC/final/extracted_flat: SAME 56 BLK_XOR2_sub.spice
+MAGIC/final/extracted_flat: SAME 1179 CLA4_CORE_sub.spice
+MAGIC/final/extracted_flat: SAME 2575 CLA4_TOP_sub.spice
+evidence/extraction: SAME 659 BLK_CARRY_flat.spice
+evidence/extraction: SAME 87 BLK_DFF_flat.spice
+evidence/extraction: SAME 12 BLK_INV_flat.spice
+evidence/extraction: SAME 23 BLK_NAND2_flat.spice
+evidence/extraction: SAME 324 BLK_PG_flat.spice
+evidence/extraction: SAME 280 BLK_SUM_flat.spice
+evidence/extraction: SAME 70 BLK_XOR2_flat.spice
+evidence/extraction: SAME 1425 CLA4_CORE_flat.spice
+evidence/extraction: SAME 3073 CLA4_TOP_flat.spice
+evidence/extraction: SAME 12 INV_flat.spice
+evidence/extraction: SAME 23 NAND2_flat.spice
+evidence/extraction: SAME 23 TG_flat.spice
+MAGIC/final/extracted: SAME 659 BLK_CARRY.spice
+MAGIC/final/extracted: SAME 661 BLK_CARRY_sub.spice
+MAGIC/final/extracted: SAME 87 BLK_DFF.spice
+MAGIC/final/extracted: SAME 89 BLK_DFF_sub.spice
+MAGIC/final/extracted: SAME 12 BLK_INV.spice
+MAGIC/final/extracted: SAME 14 BLK_INV_sub.spice
+MAGIC/final/extracted: SAME 23 BLK_NAND2.spice
+MAGIC/final/extracted: SAME 25 BLK_NAND2_sub.spice
+MAGIC/final/extracted: DIFF 1/1 324 BLK_PG.spice
+MAGIC/final/extracted: DIFF 1/1 326 BLK_PG_sub.spice
+MAGIC/final/extracted: SAME 280 BLK_SUM.spice
+MAGIC/final/extracted: SAME 282 BLK_SUM_sub.spice
+MAGIC/final/extracted: SAME 70 BLK_XOR2.spice
+MAGIC/final/extracted: SAME 72 BLK_XOR2_sub.spice
+MAGIC/final/extracted: SAME 1425 CLA4_CORE.spice
+MAGIC/final/extracted: SAME 1427 CLA4_CORE_sub.spice
+MAGIC/final/extracted: SAME 3072 CLA4_TOP.spice
+MAGIC/final/extracted: SAME 3074 CLA4_TOP_sub.spice
+
+The one difference: MAGIC/final/extracted/BLK_PG(_sub).spice, hierarchical extraction (not used for any reported
+number), capacitor 'C 0 pg2_x3' = 0.43414 fF in the package and 0.43413 fF in the re-run (last-digit rounding).
+
+Report PDF: 44 pages in both. Text differences: capacitor order in the Appendix netlist listings, and two
+sentences about DRC-log paths edited after the re-run copy was taken. No number in the body differs.

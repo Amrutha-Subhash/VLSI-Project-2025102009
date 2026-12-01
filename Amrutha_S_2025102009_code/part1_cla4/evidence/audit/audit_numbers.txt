@@ -1,0 +1,73 @@
+== Q4 flip-flop: values used = worse of rising/falling ==
+PASS sch tcq = max(tcq_rise, tcq_fall)                              report=1.41711e-10  recomputed=1.41711e-10 
+PASS sch tsetup = max(tsu10_rise, tsu10_fall)                       report=6.5625e-11   recomputed=6.5625e-11  
+PASS sch thold = max(th10_rise, th10_fall)                          report=-7.32422e-12 recomputed=-7.32422e-12
+PASS sch tcq_rise vs NGSPICE log                                    report=1.41711e-10  recomputed=1.41711e-10 
+PASS sch tcq_fall vs NGSPICE log                                    report=9.8474e-11   recomputed=9.8474e-11  
+PASS sch top.json uses the same tcq/tsetup/thold                    report=2.00012e-10  recomputed=2.00012e-10 
+PASS post tcq = max(tcq_rise, tcq_fall)                             report=2.16321e-10  recomputed=2.16321e-10 
+PASS post tsetup = max(tsu10_rise, tsu10_fall)                      report=1.27734e-10  recomputed=1.27734e-10 
+PASS post thold = max(th10_rise, th10_fall)                         report=3.90625e-12  recomputed=3.90625e-12 
+PASS post tcq_rise vs NGSPICE log                                   report=2.16321e-10  recomputed=2.16321e-10 
+PASS post tcq_fall vs NGSPICE log                                   report=1.64193e-10  recomputed=1.64193e-10 
+PASS post top.json uses the same tcq/tsetup/thold                   report=3.47962e-10  recomputed=3.47962e-10 
+== Q9 critical path: each delay vs its .meas line; tpd,max = max ==
+PASS sch s0_hl vs core_sch_c0path.log                               report=1.36771e-10  recomputed=1.36771e-10 
+PASS sch s0_lh vs core_sch_c0path.log                               report=1.46443e-10  recomputed=1.46443e-10 
+PASS sch s1_hl vs core_sch_c0path.log                               report=2.37175e-10  recomputed=2.37175e-10 
+PASS sch s1_lh vs core_sch_c0path.log                               report=2.39868e-10  recomputed=2.39868e-10 
+PASS sch s2_hl vs core_sch_c0path.log                               report=2.36704e-10  recomputed=2.36704e-10 
+PASS sch s2_lh vs core_sch_c0path.log                               report=2.40008e-10  recomputed=2.40008e-10 
+PASS sch s3_hl vs core_sch_c0path.log                               report=2.36844e-10  recomputed=2.36844e-10 
+PASS sch s3_lh vs core_sch_c0path.log                               report=2.40028e-10  recomputed=2.40028e-10 
+PASS sch c4_lh vs core_sch_c0path.log                               report=5.57046e-11  recomputed=5.57046e-11 
+PASS sch c4_hl vs core_sch_c0path.log                               report=5.91919e-11  recomputed=5.91919e-11 
+PASS sch tpd,max = max over both C0 edges                           report=2.40028e-10  recomputed=2.40028e-10 
+PASS sch tpd used in Q10/Q11 = Q9 value                             report=2.40028e-10  recomputed=2.40028e-10 
+     sch: slowest on C0 RISING edge only = 237.2 ps (s1_hl); on FALLING edge = 240.0 ps
+PASS post s0_hl vs core_post_c0path.log                             report=1.92539e-10  recomputed=1.92539e-10 
+PASS post s0_lh vs core_post_c0path.log                             report=2.03569e-10  recomputed=2.03569e-10 
+PASS post s1_hl vs core_post_c0path.log                             report=3.30511e-10  recomputed=3.30511e-10 
+PASS post s1_lh vs core_post_c0path.log                             report=3.36435e-10  recomputed=3.36435e-10 
+PASS post s2_hl vs core_post_c0path.log                             report=3.26694e-10  recomputed=3.26694e-10 
+PASS post s2_lh vs core_post_c0path.log                             report=3.34335e-10  recomputed=3.34335e-10 
+PASS post s3_hl vs core_post_c0path.log                             report=3.2624e-10   recomputed=3.2624e-10  
+PASS post s3_lh vs core_post_c0path.log                             report=3.33252e-10  recomputed=3.33252e-10 
+PASS post c4_lh vs core_post_c0path.log                             report=8.19503e-11  recomputed=8.19503e-11 
+PASS post c4_hl vs core_post_c0path.log                             report=8.69051e-11  recomputed=8.69051e-11 
+PASS post tpd,max = max over both C0 edges                          report=3.36435e-10  recomputed=3.36435e-10 
+PASS post tpd used in Q10/Q11 = Q9 value                            report=3.36435e-10  recomputed=3.36435e-10 
+     post: slowest on C0 RISING edge only = 330.5 ps (s1_hl); on FALLING edge = 336.4 ps
+== Q10 formula fmax = 1/(tpd,max + tsetup + thold) ==
+PASS sch t_formula_hint = tpd+tsu+th                                report=2.98329e-10  recomputed=2.98329e-10 
+PASS sch fmax_formula_hint = 1/T                                    report=3.35201e+09  recomputed=3.35201e+09 
+PASS sch fmax_sim = 1/tmin_sim                                      report=1.20862e+09  recomputed=1.20862e+09 
+PASS sch t_op = 1.05 * tmin_sim (5 % period margin)                 report=8.68762e-10  recomputed=8.68762e-10 
+PASS sch t_op = 1/f_op                                              report=8.68762e-10  recomputed=8.68762e-10 
+PASS post t_formula_hint = tpd+tsu+th                               report=4.68076e-10  recomputed=4.68076e-10 
+PASS post fmax_formula_hint = 1/T                                   report=2.13641e+09  recomputed=2.13641e+09 
+PASS post fmax_sim = 1/tmin_sim                                     report=8.14638e+08  recomputed=8.14638e+08 
+PASS post t_op = 1.05 * tmin_sim (5 % period margin)                report=1.28892e-09  recomputed=1.28892e-09 
+PASS post t_op = 1/f_op                                             report=1.28892e-09  recomputed=1.28892e-09 
+== Q11 power: Pavg = -VDD * integral(i(VDD))/(T2-T1); PDP = Pavg * tpd,max ==
+PASS sch T2-T1 = 10 clock periods (formula f)                       report=2.98329e-09  recomputed=2.98329e-09 
+PASS sch q_formula_hint vs NGSPICE qvdd                             report=-1.01536e-11 recomputed=-1.01536e-11
+PASS sch P at formula fmax                                          report=0.00612629   recomputed=0.00612629  
+PASS sch PDP at formula fmax                                        report=1.47048e-12  recomputed=1.47048e-12 
+PASS sch T2-T1 = 10 clock periods (f_op)                            report=8.68762e-09  recomputed=8.68762e-09 
+PASS sch q_op vs NGSPICE qvdd                                       report=-1.10105e-11 recomputed=-1.10105e-11
+PASS sch P at f_op (outputs toggling)                               report=0.00228128   recomputed=0.00228128  
+PASS sch PDP at f_op                                                report=5.47571e-13  recomputed=5.47571e-13 
+PASS post T2-T1 = 10 clock periods (formula f)                      report=4.68076e-09  recomputed=4.68076e-09 
+PASS post q_formula_hint vs NGSPICE qvdd                            report=-1.70509e-11 recomputed=-1.70509e-11
+PASS post P at formula fmax                                         report=0.00655698   recomputed=0.00655698  
+PASS post PDP at formula fmax                                       report=2.206e-12    recomputed=2.206e-12   
+PASS post T2-T1 = 10 clock periods (f_op)                           report=1.28892e-08  recomputed=1.28892e-08 
+PASS post q_op vs NGSPICE qvdd                                      report=-1.82603e-11 recomputed=-1.82603e-11
+PASS post P at f_op (outputs toggling)                              report=0.00255009   recomputed=0.00255009  
+PASS post PDP at f_op                                               report=8.5794e-13   recomputed=8.5794e-13  
+== Pass/fail functional counts ==
+     sch: func errors 0 / 16 vectors; errors at formula fmax 64; at f_op 0; random at f_op 0; core truth errors 0
+     post: func errors 0 / 16 vectors; errors at formula fmax 67; at f_op 0; random at f_op 0; core truth errors 0
+
+0 FAILED checks

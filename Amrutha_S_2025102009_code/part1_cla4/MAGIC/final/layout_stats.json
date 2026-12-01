@@ -1,0 +1,199 @@
+{
+ "BLK_INV": {
+  "name": "BLK_INV",
+  "rows": 1,
+  "width": 18,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   18
+  ],
+  "transistors": 2,
+  "nets": 2,
+  "width_um": 1.62,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_INV 0"
+  ],
+  "ext_transistors": 2,
+  "ext_caps": 8
+ },
+ "BLK_XOR2": {
+  "name": "BLK_XOR2",
+  "rows": 1,
+  "width": 108,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   108
+  ],
+  "transistors": 16,
+  "nets": 6,
+  "width_um": 9.72,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_XOR2 0"
+  ],
+  "ext_transistors": 16,
+  "ext_caps": 38
+ },
+ "BLK_DFF": {
+  "name": "BLK_DFF",
+  "rows": 1,
+  "width": 234,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   234
+  ],
+  "transistors": 18,
+  "nets": 9,
+  "width_um": 21.06,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_DFF 0"
+  ],
+  "ext_transistors": 18,
+  "ext_caps": 51
+ },
+ "BLK_NAND2": {
+  "name": "BLK_NAND2",
+  "rows": 1,
+  "width": 27,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   27
+  ],
+  "transistors": 4,
+  "nets": 3,
+  "width_um": 2.43,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_NAND2 0"
+  ],
+  "ext_transistors": 4,
+  "ext_caps": 15
+ },
+ "BLK_PG": {
+  "name": "BLK_PG",
+  "rows": 1,
+  "width": 504,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   504
+  ],
+  "transistors": 72,
+  "nets": 28,
+  "width_um": 45.36,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_PG 0"
+  ],
+  "ext_transistors": 72,
+  "ext_caps": 180
+ },
+ "BLK_CARRY": {
+  "name": "BLK_CARRY",
+  "rows": 1,
+  "width": 756,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   756
+  ],
+  "transistors": 104,
+  "nets": 41,
+  "width_um": 68.04,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_CARRY 0"
+  ],
+  "ext_transistors": 104,
+  "ext_caps": 451
+ },
+ "BLK_SUM": {
+  "name": "BLK_SUM",
+  "rows": 1,
+  "width": 432,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   432
+  ],
+  "transistors": 64,
+  "nets": 24,
+  "width_um": 38.88,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_SUM 0"
+  ],
+  "ext_transistors": 64,
+  "ext_caps": 152
+ },
+ "CLA4_CORE": {
+  "name": "CLA4_CORE",
+  "rows": 2,
+  "width": 1008,
+  "height": 216,
+  "row_y": [
+   0,
+   108
+  ],
+  "row_w": [
+   1008,
+   756
+  ],
+  "transistors": 248,
+  "nets": 81,
+  "width_um": 90.72,
+  "height_um": 19.44,
+  "drc": [
+   "DRCCOUNT CLA4_CORE 0"
+  ],
+  "ext_transistors": 248,
+  "ext_caps": 929
+ },
+ "CLA4_TOP": {
+  "name": "CLA4_TOP",
+  "rows": 4,
+  "width": 1350,
+  "height": 468,
+  "row_y": [
+   0,
+   108,
+   216,
+   360
+  ],
+  "row_w": [
+   1170,
+   1188,
+   1332,
+   1350
+  ],
+  "transistors": 500,
+  "nets": 180,
+  "width_um": 121.5,
+  "height_um": 42.12,
+  "drc": [
+   "DRCCOUNT CLA4_TOP 0"
+  ],
+  "ext_transistors": 500,
+  "ext_caps": 2072
+ }
+}

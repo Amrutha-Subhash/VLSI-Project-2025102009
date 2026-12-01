@@ -1,0 +1,54 @@
+* DFF characterisation (post) setup sweep
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/BLK_DFF_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VCLK clk 0 PULSE(0 1.8 0.975n 50p 50p 0.95n 2n)
+Vd0 d0 0 PWL(0 0 2.85055n 0 2.90055n 1.8 7n 1.8 )
+X0 d0 clk q0 vdd 0 BLK_DFF_EXT
+XL0 q0 ql0 vdd 0 INV
+Vd1 d1 0 PWL(0 0 2.89055n 0 2.94055n 1.8 7n 1.8 )
+X1 d1 clk q1 vdd 0 BLK_DFF_EXT
+XL1 q1 ql1 vdd 0 INV
+Vd2 d2 0 PWL(0 0 2.90855n 0 2.95855n 1.8 7n 1.8 )
+X2 d2 clk q2 vdd 0 BLK_DFF_EXT
+XL2 q2 ql2 vdd 0 INV
+Vd3 d3 0 PWL(0 0 2.91255n 0 2.96255n 1.8 7n 1.8 )
+X3 d3 clk q3 vdd 0 BLK_DFF_EXT
+XL3 q3 ql3 vdd 0 INV
+Vd4 d4 0 PWL(0 0 2.93055n 0 2.98055n 1.8 7n 1.8 )
+X4 d4 clk q4 vdd 0 BLK_DFF_EXT
+XL4 q4 ql4 vdd 0 INV
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 1p 6n
+meas tran tr0 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q0) VAL=0.9 RISE=1 TD=2.5n
+meas tran tf0 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q0) VAL=0.9 FALL=1 TD=2.5n
+meas tran qa0 FIND v(q0) AT=3.9n
+meas tran qb0 FIND v(q0) AT=4.9n
+meas tran tr1 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q1) VAL=0.9 RISE=1 TD=2.5n
+meas tran tf1 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q1) VAL=0.9 FALL=1 TD=2.5n
+meas tran qa1 FIND v(q1) AT=3.9n
+meas tran qb1 FIND v(q1) AT=4.9n
+meas tran tr2 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q2) VAL=0.9 RISE=1 TD=2.5n
+meas tran tf2 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q2) VAL=0.9 FALL=1 TD=2.5n
+meas tran qa2 FIND v(q2) AT=3.9n
+meas tran qb2 FIND v(q2) AT=4.9n
+meas tran tr3 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q3) VAL=0.9 RISE=1 TD=2.5n
+meas tran tf3 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q3) VAL=0.9 FALL=1 TD=2.5n
+meas tran qa3 FIND v(q3) AT=3.9n
+meas tran qb3 FIND v(q3) AT=4.9n
+meas tran tr4 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q4) VAL=0.9 RISE=1 TD=2.5n
+meas tran tf4 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q4) VAL=0.9 FALL=1 TD=2.5n
+meas tran qa4 FIND v(q4) AT=3.9n
+meas tran qb4 FIND v(q4) AT=4.9n
+set curplottitle="Amrutha-S-2025102009-Q5-post-DFF-setup"
+hardcopy plots/dff_post_setup.ps v(clk) v(d0) v(d1) v(d2) v(d3) v(d4) v(q0) v(q1) v(q2) v(q3) v(q4) xlimit 2.6n 4n
+.endc
+.end

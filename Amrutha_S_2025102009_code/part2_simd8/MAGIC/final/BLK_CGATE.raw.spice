@@ -1,0 +1,49 @@
+* SPICE3 file created from BLK_CGATE.ext - technology: scmos
+
+M1000 cg_mb mode vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1001 cg_mb mode gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1002 cg cg_x vdd vdd pfet w=1.8u l=0.18u
++  ad=2.916p pd=14.04u as=5.022p ps=27.18u
+M1003 cg cg_x gnd gnd nfet w=0.9u l=0.18u
++  ad=1.458p pd=8.64u as=2.592p ps=15.48u
+M1004 cg cg_x vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1005 cg cg_x gnd gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1006 cg cg_x vdd vdd pfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1007 cg cg_x gnd gnd nfet w=0.9u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1008 gnd cg_mb cg_n/a_10_12# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1009 cg_x cy vdd vdd pfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1010 cg_n/a_10_12# cy cg_x gnd nfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1011 vdd cg_mb cg_x vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+C0 cy cg_x 0.17428f
+C1 cg cg_x 0.57284f
+C2 cg_n/a_10_12# gnd 0
+C3 cg_mb gnd 0.21675f
+C4 gnd cg_x 0.32599f
+C5 cy gnd 0.06451f
+C6 cg_mb vdd 0.40643f
+C7 mode gnd 0.08631f
+C8 cg gnd 0.52212f
+C9 vdd cg_x 0.54641f
+C10 cy vdd 0.05167f
+C11 cg_n/a_10_12# cg_x 0
+C12 mode vdd 0.05222f
+C13 cg vdd 0.8412f
+C14 cg_mb cg_x 0.48504f
+C15 cg_mb cy 0.2472f
+C16 cg_mb mode 0.12769f
+C17 cg_mb 0 0.42249f **FLOATING
+C18 cy 0 0.13456f **FLOATING
+C19 cg_x 0 1.335f **FLOATING
+C20 vdd 0 5.65947f **FLOATING
+C21 cg 0 0.65344f **FLOATING
+C22 mode 0 0.31007f **FLOATING

@@ -1,0 +1,181 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * blk_pg vector test (sch) blk_pg_sch_vec_0400
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a0                                         1.8
+a1                                           0
+a2                                           0
+a3                                         1.8
+b0                                         1.8
+b1                                           0
+b2                                         1.8
+b3                                           0
+xdut.pg0_x1                        1.55935e-08
+xdut.xpg0_n1.nx                    7.79674e-09
+g0                                         1.8
+xdut.pg0_x2                                1.8
+xdut.xpg0_n2.nx                        1.41588
+xdut.pg0_x3                                1.8
+xdut.xpg0_n3.nx                        1.41588
+p0                                 1.55935e-08
+xdut.xpg0_n4.nx                    7.79674e-09
+xdut.pg1_x1                                1.8
+xdut.xpg1_n1.nx                       0.037844
+g1                                 7.59159e-09
+xdut.pg1_x2                                1.8
+xdut.xpg1_n2.nx                    6.66767e-09
+xdut.pg1_x3                                1.8
+xdut.xpg1_n3.nx                    6.66767e-09
+p1                                 1.55935e-08
+xdut.xpg1_n4.nx                    7.79674e-09
+xdut.pg2_x1                                1.8
+xdut.xpg2_n1.nx                    6.66767e-09
+g2                                  7.5916e-09
+xdut.pg2_x2                                1.8
+xdut.xpg2_n2.nx                    6.66767e-09
+xdut.pg2_x3                        1.55935e-08
+xdut.xpg2_n3.nx                    7.79674e-09
+p2                                         1.8
+xdut.xpg2_n4.nx                        1.41585
+xdut.pg3_x1                                1.8
+xdut.xpg3_n1.nx                        1.41588
+g3                                  7.5916e-09
+xdut.pg3_x2                        1.55935e-08
+xdut.xpg3_n2.nx                    7.79674e-09
+xdut.pg3_x3                                1.8
+xdut.xpg3_n3.nx                    6.66767e-09
+p3                                         1.8
+xdut.xpg3_n4.nx                    6.66767e-09
+ld_p0                                      1.8
+ld_p1                                      1.8
+ld_p2                              7.12264e-09
+ld_p3                              7.12264e-09
+ld_g0                              7.12264e-09
+ld_g1                                      1.8
+ld_g2                                      1.8
+ld_g3                                      1.8
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -4.53341e-10
+
+ Reference value :  2.97550e-09
+ Reference value :  5.36250e-09
+ Reference value :  7.79250e-09
+ Reference value :  9.92250e-09
+ Reference value :  1.21425e-08
+ Reference value :  1.41975e-08
+ Reference value :  1.59625e-08
+ Reference value :  1.76525e-08
+ Reference value :  1.94075e-08
+ Reference value :  2.10525e-08
+ Reference value :  2.24975e-08
+ Reference value :  2.39275e-08
+ Reference value :  2.55025e-08
+ Reference value :  2.70925e-08
+ Reference value :  2.85265e-08
+ Reference value :  3.01075e-08
+ Reference value :  3.16825e-08
+ Reference value :  3.31375e-08
+ Reference value :  3.45825e-08
+ Reference value :  3.62475e-08
+ Reference value :  3.80725e-08
+ Reference value :  3.97975e-08
+ Reference value :  4.13075e-08
+ Reference value :  4.29925e-08
+ Reference value :  4.45425e-08
+ Reference value :  4.62675e-08
+ Reference value :  4.81375e-08
+ Reference value :  5.00825e-08
+ Reference value :  5.21875e-08
+ Reference value :  5.40625e-08
+ Reference value :  5.59375e-08
+ Reference value :  5.78425e-08
+ Reference value :  5.99275e-08
+ Reference value :  6.17825e-08
+ Reference value :  6.38175e-08
+ Reference value :  6.55875e-08
+ Reference value :  6.75825e-08
+ Reference value :  6.93075e-08
+ Reference value :  7.14075e-08
+ Reference value :  7.34925e-08
+ Reference value :  7.53425e-08
+ Reference value :  7.74025e-08
+ Reference value :  7.94875e-08
+ Reference value :  8.10675e-08
+ Reference value :  8.30225e-08
+ Reference value :  8.50525e-08
+ Reference value :  8.70025e-08
+ Reference value :  8.89725e-08
+ Reference value :  9.10375e-08
+ Reference value :  9.27825e-08
+ Reference value :  9.47075e-08
+ Reference value :  9.64475e-08
+ Reference value :  9.84425e-08
+ Reference value :  1.00223e-07
+ Reference value :  1.02178e-07
+ Reference value :  1.04013e-07
+ Reference value :  1.05703e-07
+ Reference value :  1.07688e-07
+ Reference value :  1.09578e-07
+ Reference value :  1.11403e-07
+ Reference value :  1.13263e-07
+ Reference value :  1.15203e-07
+ Reference value :  1.16943e-07
+ Reference value :  1.18593e-07
+ Reference value :  1.20548e-07
+ Reference value :  1.22608e-07
+ Reference value :  1.24388e-07
+ Reference value :  1.26273e-07
+ Reference value :  1.28288e-07
+ Reference value :  1.30008e-07
+ Reference value :  1.32013e-07
+ Reference value :  1.33913e-07
+ Reference value :  1.35553e-07
+ Reference value :  1.37163e-07
+ Reference value :  1.38798e-07
+ Reference value :  1.40563e-07
+ Reference value :  1.42293e-07
+ Reference value :  1.44158e-07
+ Reference value :  1.46183e-07
+ Reference value :  1.48253e-07
+ Reference value :  1.50178e-07
+ Reference value :  1.52263e-07
+ Reference value :  1.54318e-07
+ Reference value :  1.56248e-07
+ Reference value :  1.58288e-07
+ Reference value :  1.60338e-07
+ Reference value :  1.62273e-07
+ Reference value :  1.64358e-07
+ Reference value :  1.66433e-07
+No. of Data Rows : 33968
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

@@ -1,0 +1,23 @@
+* BLK_INV vector test (post) blk_inv_post_vec_0000
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/BLK_INV_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+Va a 0 PWL(0 0 1.475n 0 1.525n 1.8 2.975n 1.8 3.025n 0 5.5n 0 )
+Xdut a y vdd 0 BLK_INV_EXT
+XLD_y y ld_y vdd 0 INV
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 5p 4.5n
+linearize v(y)
+set wr_singlescale
+set wr_vecnames
+wrdata data/blk_inv_post_vec_0000.txt v(y)
+.endc
+.end

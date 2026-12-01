@@ -1,0 +1,25 @@
+* SPICE3 file created from BLK_NAND2_flat.ext - technology: scmos
+
+M1000 gnd b a_10_12# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1001 y a vdd vdd pfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1002 a_10_12# a y gnd nfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1003 vdd b y vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+C0 a_10_12# gnd 0
+C1 gnd b 0.07021f
+C2 vdd b 0.05187f
+C3 gnd y 0.06712f
+C4 a_10_12# y 0
+C5 y b 0.12374f
+C6 gnd a 0.06437f
+C7 vdd y 0.35486f
+C8 a b 0.1295f
+C9 vdd a 0.05181f
+C10 a y 0.17427f
+C11 y 0 0.11035f **FLOATING
+C12 b 0 0.19954f **FLOATING
+C13 a 0 0.19182f **FLOATING
+C14 vdd 0 1.8909f **FLOATING

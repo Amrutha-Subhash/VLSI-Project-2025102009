@@ -1,0 +1,72 @@
+* SPICE3 file created from BLK_XOR2_flat.ext - technology: scmos
+
+M1000 x_x3 b vdd vdd pfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1001 gnd b a_10_12# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1002 y x_x2 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1003 x_x1 a vdd vdd pfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1004 a_64_12# b x_x3 gnd nfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1005 vdd x_x1 x_x3 vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1006 a_91_12# x_x2 y gnd nfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1007 a_10_12# a x_x1 gnd nfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1008 vdd x_x3 y vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1009 x_x2 a vdd vdd pfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1010 gnd x_x1 a_64_12# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1011 gnd x_x3 a_91_12# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1012 a_37_12# a x_x2 gnd nfet w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1013 vdd x_x1 x_x2 vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1014 gnd x_x1 a_37_12# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1015 vdd b x_x1 vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+C0 x_x3 gnd 0.28581f
+C1 a_64_12# gnd 0
+C2 b a 0.26554f
+C3 x_x2 b 0.00701f
+C4 b x_x3 0.22296f
+C5 a_91_12# gnd 0
+C6 x_x2 a 0.20766f
+C7 b vdd 0.14866f
+C8 a vdd 0.10349f
+C9 x_x2 x_x3 0.13406f
+C10 x_x2 vdd 0.40654f
+C11 a_37_12# gnd 0
+C12 x_x3 a_64_12# 0
+C13 x_x3 vdd 0.43585f
+C14 x_x1 gnd 0.20732f
+C15 a_10_12# x_x1 0
+C16 y gnd 0.2156f
+C17 b x_x1 0.53503f
+C18 x_x2 a_37_12# 0
+C19 a x_x1 0.3108f
+C20 a_10_12# gnd 0
+C21 x_x2 x_x1 0.26665f
+C22 x_x2 y 0.17634f
+C23 x_x3 x_x1 0.18347f
+C24 b gnd 0.13435f
+C25 x_x3 y 0.12939f
+C26 x_x1 vdd 0.48689f
+C27 y vdd 0.35486f
+C28 a gnd 0.13973f
+C29 x_x2 gnd 0.29351f
+C30 a_91_12# y 0
+C31 y 0 0.09268f **FLOATING
+C32 x_x3 0 0.60578f **FLOATING
+C33 x_x2 0 0.43058f **FLOATING
+C34 x_x1 0 0.65047f **FLOATING
+C35 b 0 0.53082f **FLOATING
+C36 a 0 0.5218f **FLOATING
+C37 vdd 0 6.13196f **FLOATING

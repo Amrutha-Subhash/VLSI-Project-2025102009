@@ -1,0 +1,52 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * dff characterisation (post) h_rise
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+d0                                           0
+x0.f_xmb                                   1.8
+x0.f_xm                            2.39305e-09
+x0.f_xs                            1.30987e-08
+x0.f_cb                                    1.8
+x0.f_qm                            9.50908e-09
+q0                                 1.07056e-08
+x0.f_xsb                                   1.8
+ql0                                        1.8
+vd0#branch                         5.40028e-12
+vclk#branch                                  0
+vdd#branch                        -8.84915e-11
+
+ Reference value :  8.52280e-10
+ Reference value :  1.52350e-09
+ Reference value :  2.14550e-09
+ Reference value :  2.83850e-09
+ Reference value :  3.43850e-09
+ Reference value :  4.13450e-09
+ Reference value :  4.81950e-09
+ Reference value :  5.45950e-09
+No. of Data Rows : 6053
+tr0                 =  3.92547e-10 targ=  3.39255e-09 trig=  3.00000e-09
+tf0                 =  2.16419e-09 targ=  5.16419e-09 trig=  3.00000e-09
+qa0                 =  1.80002e+00
+qb0                 =  1.80000e+00
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

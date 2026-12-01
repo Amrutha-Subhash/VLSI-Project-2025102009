@@ -1,0 +1,164 @@
+\
+* Integrated 4-bit Carry Lookahead Adder
+* VDD = 1.8 V, L = 0.18 um
+
+.include "TSMC_180nm.txt"
+.temp 27
+
+VDD vdd 0 DC 1.8
+* Critical carry propagation test: A=1111, B=0000
+VA0 a0 0 DC 1.8
+VA1 a1 0 DC 1.8
+VA2 a2 0 DC 1.8
+VA3 a3 0 DC 1.8
+
+VB0 b0 0 DC 0
+VB1 b1 0 DC 0
+VB2 b2 0 DC 0
+VB3 b3 0 DC 0
+
+VCIN c0 0 PULSE(0 1.8 10n 100p 100p 20n 40n)
+* Propagate generation
+XP0 a0 b0 p0 vdd 0 XOR2
+XP1 a1 b1 p1 vdd 0 XOR2
+XP2 a2 b2 p2 vdd 0 XOR2
+XP3 a3 b3 p3 vdd 0 XOR2
+
+* Generate generation
+XG0 a0 b0 g0 vdd 0 AND2
+XG1 a1 b1 g1 vdd 0 AND2
+XG2 a2 b2 g2 vdd 0 AND2
+XG3 a3 b3 g3 vdd 0 AND2
+
+* Carry generation
+XC1 p0 g0 c0 c1 vdd 0 CARRY1
+XC2 p1 g1 p0 g0 c0 c2 vdd 0 CARRY2
+XC3 p2 g2 p1 g1 p0 g0 c0 c3 vdd 0 CARRY3
+XC4 p3 g3 p2 g2 p1 g1 p0 g0 c0 c4 vdd 0 CARRY4
+
+* Sum generation
+XS0 p0 c0 s0 vdd 0 XOR2
+XS1 p1 c1 s1 vdd 0 XOR2
+XS2 p2 c2 s2 vdd 0 XOR2
+XS3 p3 c3 s3 vdd 0 XOR2
+
+* Required inverter loads on sum outputs
+XL0 s0 s0_load vdd 0 INVLOAD
+XL1 s1 s1_load vdd 0 INVLOAD
+XL2 s2 s2_load vdd 0 INVLOAD
+XL3 s3 s3_load vdd 0 INVLOAD
+
+* ---------- Basic gates ----------
+
+.subckt INV A Y VDD VSS
+MP1 Y A VDD VDD CMOSP W=1.8u L=0.18u
+MN1 Y A VSS VSS CMOSN W=1.8u L=0.18u
+.ends INV
+
+.subckt INVLOAD A Y VDD VSS
+MP1 Y A VDD VDD CMOSP W=1.8u L=0.18u
+MN1 Y A VSS VSS CMOSN W=0.9u L=0.18u
+.ends INVLOAD
+
+.subckt NAND2 A B Y VDD VSS
+MP1 Y A VDD VDD CMOSP W=1.8u L=0.18u
+MP2 Y B VDD VDD CMOSP W=1.8u L=0.18u
+MN1 Y A nx VSS CMOSN W=1.8u L=0.18u
+MN2 nx B VSS VSS CMOSN W=1.8u L=0.18u
+.ends NAND2
+
+.subckt NAND3 A B C Y VDD VSS
+MP1 Y A VDD VDD CMOSP W=1.8u L=0.18u
+MP2 Y B VDD VDD CMOSP W=1.8u L=0.18u
+MP3 Y C VDD VDD CMOSP W=1.8u L=0.18u
+MN1 Y A nx1 VSS CMOSN W=1.8u L=0.18u
+MN2 nx1 B nx2 VSS CMOSN W=1.8u L=0.18u
+MN3 nx2 C VSS VSS CMOSN W=1.8u L=0.18u
+.ends NAND3
+
+.subckt NAND4 A B C D Y VDD VSS
+MP1 Y A VDD VDD CMOSP W=1.8u L=0.18u
+MP2 Y B VDD VDD CMOSP W=1.8u L=0.18u
+MP3 Y C VDD VDD CMOSP W=1.8u L=0.18u
+MP4 Y D VDD VDD CMOSP W=1.8u L=0.18u
+MN1 Y A nx1 VSS CMOSN W=1.8u L=0.18u
+MN2 nx1 B nx2 VSS CMOSN W=1.8u L=0.18u
+MN3 nx2 C nx3 VSS CMOSN W=1.8u L=0.18u
+MN4 nx3 D VSS VSS CMOSN W=1.8u L=0.18u
+.ends NAND4
+
+.subckt NAND5 A B C D E Y VDD VSS
+MP1 Y A VDD VDD CMOSP W=1.8u L=0.18u
+MP2 Y B VDD VDD CMOSP W=1.8u L=0.18u
+MP3 Y C VDD VDD CMOSP W=1.8u L=0.18u
+MP4 Y D VDD VDD CMOSP W=1.8u L=0.18u
+MP5 Y E VDD VDD CMOSP W=1.8u L=0.18u
+MN1 Y A nx1 VSS CMOSN W=1.8u L=0.18u
+MN2 nx1 B nx2 VSS CMOSN W=1.8u L=0.18u
+MN3 nx2 C nx3 VSS CMOSN W=1.8u L=0.18u
+MN4 nx3 D nx4 VSS CMOSN W=1.8u L=0.18u
+MN5 nx4 E VSS VSS CMOSN W=1.8u L=0.18u
+.ends NAND5
+
+.subckt XOR2 A B Y VDD VSS
+X1 A B n1 VDD VSS NAND2
+X2 A n1 n2 VDD VSS NAND2
+X3 B n1 n3 VDD VSS NAND2
+X4 n2 n3 Y VDD VSS NAND2
+.ends XOR2
+
+.subckt AND2 A B Y VDD VSS
+X1 A B n1 VDD VSS NAND2
+X2 n1 n1 Y VDD VSS NAND2
+.ends AND2
+
+* ---------- Carry lookahead blocks ----------
+
+.subckt CARRY1 P0 G0 C0 C1 VDD VSS
+X1 P0 C0 n1 VDD VSS NAND2
+X2 G0 G0 n2 VDD VSS NAND2
+X3 n1 n2 C1 VDD VSS NAND2
+.ends CARRY1
+
+.subckt CARRY2 P1 G1 P0 G0 C0 C2 VDD VSS
+X1 P1 G0 n1 VDD VSS NAND2
+X2 P1 P0 C0 n2 VDD VSS NAND3
+X3 G1 G1 n3 VDD VSS NAND2
+X4 n1 n2 n3 C2 VDD VSS NAND3
+.ends CARRY2
+
+.subckt CARRY3 P2 G2 P1 G1 P0 G0 C0 C3 VDD VSS
+X1 P2 G1 n1 VDD VSS NAND2
+X2 P2 P1 G0 n2 VDD VSS NAND3
+X3 P2 P1 P0 C0 n3 VDD VSS NAND4
+X4 G2 G2 n4 VDD VSS NAND2
+X5 n1 n2 n3 n4 C3 VDD VSS NAND4
+.ends CARRY3
+
+.subckt CARRY4 P3 G3 P2 G2 P1 G1 P0 G0 C0 C4 VDD VSS
+X1 P3 G2 n1 VDD VSS NAND2
+X2 P3 P2 G1 n2 VDD VSS NAND3
+X3 P3 P2 P1 G0 n3 VDD VSS NAND4
+X4 P3 P2 P1 P0 C0 n4 VDD VSS NAND5
+X5 G3 G3 n5 VDD VSS NAND2
+X6 n1 n2 n3 n4 n5 C4 VDD VSS NAND5
+.ends CARRY4
+.control
+tran 10p 50n
+meas tran q_supply INTEG i(VDD) FROM=10n TO=50n
+* C0 rising: sum outputs fall, carry outputs rise
+meas tran td_s0_fall TRIG v(c0) VAL=0.9 RISE=1 TARG v(s0) VAL=0.9 FALL=1
+meas tran td_s1_fall TRIG v(c0) VAL=0.9 RISE=1 TARG v(s1) VAL=0.9 FALL=1
+meas tran td_s2_fall TRIG v(c0) VAL=0.9 RISE=1 TARG v(s2) VAL=0.9 FALL=1
+meas tran td_s3_fall TRIG v(c0) VAL=0.9 RISE=1 TARG v(s3) VAL=0.9 FALL=1
+meas tran td_c4_rise TRIG v(c0) VAL=0.9 RISE=1 TARG v(c4) VAL=0.9 RISE=1
+
+* C0 falling: sum outputs rise, carry outputs fall
+meas tran td_s0_rise TRIG v(c0) VAL=0.9 FALL=1 TARG v(s0) VAL=0.9 RISE=1
+meas tran td_s1_rise TRIG v(c0) VAL=0.9 FALL=1 TARG v(s1) VAL=0.9 RISE=1
+meas tran td_s2_rise TRIG v(c0) VAL=0.9 FALL=1 TARG v(s2) VAL=0.9 RISE=1
+meas tran td_s3_rise TRIG v(c0) VAL=0.9 FALL=1 TARG v(s3) VAL=0.9 RISE=1
+meas tran td_c4_fall TRIG v(c0) VAL=0.9 FALL=1 TARG v(c4) VAL=0.9 FALL=1
+plot v(c0) v(c1) v(c2) v(c3) v(c4) v(s0) v(s1) v(s2) v(s3)
+wrdata cla4_critical_waveform.txt v(c0) v(c1) v(c2) v(c3) v(c4) v(s0) v(s1) v(s2) v(s3)
+.endc

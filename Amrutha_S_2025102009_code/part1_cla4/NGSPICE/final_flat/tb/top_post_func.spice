@@ -1,0 +1,46 @@
+* CLA4 top (post) T=4ns top_post_func
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/CLA4_TOP_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VCLK clk 0 PULSE(0 1.8 3.975n 50p 50p 1.95n 4n)
+Va0 a0 0 PWL(0 0 5.975n 0 6.025n 1.8 13.975n 1.8 14.025n 0 21.975n 0 22.025n 1.8 29.975n 1.8 30.025n 0 
++ 33.975n 0 34.025n 1.8 53.975n 1.8 54.025n 0 77.8n 0 )
+Va1 a1 0 PWL(0 0 5.975n 0 6.025n 1.8 13.975n 1.8 14.025n 0 29.975n 0 30.025n 1.8 41.975n 1.8 42.025n 0 
++ 45.975n 0 46.025n 1.8 57.975n 1.8 58.025n 0 77.8n 0 )
+Va2 a2 0 PWL(0 0 5.975n 0 6.025n 1.8 13.975n 1.8 14.025n 0 21.975n 0 22.025n 1.8 29.975n 1.8 30.025n 0 
++ 33.975n 0 34.025n 1.8 41.975n 1.8 42.025n 0 45.975n 0 46.025n 1.8 49.975n 1.8 50.025n 0 53.975n 0 
++ 54.025n 1.8 57.975n 1.8 58.025n 0 77.8n 0 )
+Va3 a3 0 PWL(0 0 5.975n 0 6.025n 1.8 13.975n 1.8 14.025n 0 29.975n 0 30.025n 1.8 41.975n 1.8 42.025n 0 
++ 53.975n 0 54.025n 1.8 61.975n 1.8 62.025n 0 77.8n 0 )
+Vb0 b0 0 PWL(0 0 13.975n 0 14.025n 1.8 25.975n 1.8 26.025n 0 29.975n 0 30.025n 1.8 41.975n 1.8 42.025n 0 
++ 45.975n 0 46.025n 1.8 49.975n 1.8 50.025n 0 53.975n 0 54.025n 1.8 61.975n 1.8 62.025n 0 77.8n 0 )
+Vb1 b1 0 PWL(0 0 13.975n 0 14.025n 1.8 29.975n 1.8 30.025n 0 33.975n 0 34.025n 1.8 41.975n 1.8 42.025n 0 
++ 45.975n 0 46.025n 1.8 49.975n 1.8 50.025n 0 77.8n 0 )
+Vb2 b2 0 PWL(0 0 13.975n 0 14.025n 1.8 21.975n 1.8 22.025n 0 29.975n 0 30.025n 1.8 41.975n 1.8 42.025n 0 
++ 45.975n 0 46.025n 1.8 53.975n 1.8 54.025n 0 77.8n 0 )
+Vb3 b3 0 PWL(0 0 13.975n 0 14.025n 1.8 21.975n 1.8 22.025n 0 25.975n 0 26.025n 1.8 29.975n 1.8 30.025n 0 
++ 33.975n 0 34.025n 1.8 45.975n 1.8 46.025n 0 49.975n 0 50.025n 1.8 57.975n 1.8 58.025n 0 77.8n 0 )
+Vcin cin 0 PWL(0 0 9.975n 0 10.025n 1.8 13.975n 1.8 14.025n 0 17.975n 0 18.025n 1.8 21.975n 1.8 22.025n 0 
++ 29.975n 0 30.025n 1.8 33.975n 1.8 34.025n 0 37.975n 0 38.025n 1.8 41.975n 1.8 42.025n 0 49.975n 0 
++ 50.025n 1.8 53.975n 1.8 54.025n 0 57.975n 0 58.025n 1.8 61.975n 1.8 62.025n 0 77.8n 0 )
+Xdut a0 a1 a2 a3 b0 b1 b2 b3 cin clk s0 s1 s2 s3 cout vdd 0 CLA4_TOP_EXT
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 2p 76.8n
+set curplottitle="Amrutha-S-2025102009-Q8-post-full-circuit-inputs"
+hardcopy plots/top_post_func_in.ps v(clk)+20 v(cin)+18 v(a3)+16 v(a2)+14 v(a1)+12 v(a0)+10 v(b3)+8 v(b2)+6 v(b1)+4 v(b0)+2
+set curplottitle="Amrutha-S-2025102009-Q8-post-full-circuit-outputs"
+hardcopy plots/top_post_func_out.ps v(clk)+12.5 v(cout)+10 v(s3)+7.5 v(s2)+5 v(s1)+2.5 v(s0)
+linearize v(s0) v(s1) v(s2) v(s3) v(cout)
+set wr_singlescale
+set wr_vecnames
+wrdata data/top_post_func.txt v(s0) v(s1) v(s2) v(s3) v(cout)
+.endc
+.end

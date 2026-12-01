@@ -1,0 +1,38 @@
+* BLK_CGATE : FLAT extraction from the MAGIC layout, as a subcircuit
+.subckt BLK_CGATE_EXT cy mode cg VDD VSS
+M1000 cg cg_x VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1001 cg_mb mode VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1002 cg_x cy VDD VDD CMOSP w=1.8u l=0.18u ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1003 cg cg_x VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1004 cg cg_x VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1005 cg_mb mode VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1006 a_28_12# cy cg_x VSS CMOSN w=1.8u l=0.18u ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1007 VDD cg_mb cg_x VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1008 cg cg_x VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1009 VSS cg_mb a_28_12# VSS CMOSN w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1010 cg cg_x VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1011 cg cg_x VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+C0 VSS cg_mb 0.21675f
+C1 cy VDD 0.05167f
+C2 VSS a_28_12# 0
+C3 mode VDD 0.05222f
+C4 cy cg_mb 0.2472f
+C5 cg VDD 0.91545f
+C6 mode cg_mb 0.12769f
+C7 cg_x VDD 0.54667f
+C8 cg_x cg_mb 0.48504f
+C9 a_28_12# cg_x 0
+C10 VSS cy 0.06451f
+C11 VSS mode 0.08631f
+C12 VSS cg 0.55513f
+C13 VSS cg_x 0.32613f
+C14 cg_x cy 0.17428f
+C15 cg_mb VDD 0.40643f
+C16 cg cg_x 0.63075f
+C17 cg 0 0.65344f
+C18 cg_x 0 1.27733f
+C19 cg_mb 0 0.42249f
+C20 cy 0 0.13456f
+C21 mode 0 0.31007f
+C22 VDD 0 5.64181f
+.ends BLK_CGATE_EXT

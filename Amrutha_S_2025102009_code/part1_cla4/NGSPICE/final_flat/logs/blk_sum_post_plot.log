@@ -1,0 +1,68 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * blk_sum waveform (post)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+p0                                           0
+p1                                           0
+p2                                           0
+p3                                           0
+c0                                           0
+c1                                           0
+c2                                           0
+c3                                           0
+xdut.sx1_x3                                1.8
+s1                                  1.5579e-08
+xdut.sx2_x3                                1.8
+s2                                  1.5579e-08
+xdut.sx3_x3                                1.8
+s3                                  1.5579e-08
+xdut.sx1_x2                                1.8
+xdut.sx0_x3                                1.8
+xdut.sx2_x2                                1.8
+s0                                  1.5579e-08
+xdut.sx0_x2                                1.8
+xdut.sx0_x1                                1.8
+xdut.sx2_x1                                1.8
+xdut.sx1_x1                                1.8
+xdut.sx3_x1                                1.8
+xdut.sx3_x2                                1.8
+ld_s0                                      1.8
+ld_s1                                      1.8
+ld_s2                                      1.8
+ld_s3                                      1.8
+vc3#branch                                   0
+vc2#branch                                   0
+vc1#branch                                   0
+vc0#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdd#branch                        -3.25304e-10
+
+ Reference value :  4.04750e-09
+ Reference value :  7.90750e-09
+No. of Data Rows : 2144
+
+The file "plots/blk_sum_post.ps" may be printed on a postscript printer.
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

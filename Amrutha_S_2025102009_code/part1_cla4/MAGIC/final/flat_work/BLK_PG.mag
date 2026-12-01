@@ -1,0 +1,255 @@
+magic
+tech scmos
+timestamp 1794603232
+<< checkpaint >>
+rect -167 -167 671 275
+<< metal1 >>
+rect -16 90 504 98
+rect 0 0 520 8
+<< metal2 >>
+rect 4 50 7 68
+rect 13 50 16 59
+rect 22 46 25 55
+rect 31 50 34 59
+rect 39 50 44 55
+rect 49 50 52 68
+rect 58 50 61 68
+rect 67 50 70 59
+rect 76 46 79 55
+rect 85 46 88 55
+rect 94 50 97 59
+rect 103 50 106 68
+rect 111 50 116 55
+rect 121 46 124 55
+rect 130 50 133 68
+rect 139 50 142 59
+rect 148 46 151 55
+rect 157 50 160 59
+rect 165 50 170 55
+rect 175 50 178 68
+rect 184 50 187 68
+rect 193 50 196 59
+rect 202 46 205 55
+rect 211 46 214 55
+rect 220 50 223 59
+rect 229 50 232 68
+rect 237 50 242 55
+rect 247 46 250 55
+rect 256 50 259 68
+rect 265 50 268 59
+rect 274 46 277 55
+rect 283 50 286 59
+rect 291 50 296 55
+rect 301 50 304 68
+rect 310 50 313 68
+rect 319 50 322 59
+rect 328 46 331 55
+rect 337 46 340 55
+rect 346 50 349 59
+rect 355 50 358 68
+rect 363 50 368 55
+rect 373 46 376 55
+rect 382 50 385 68
+rect 391 50 394 59
+rect 400 46 403 55
+rect 409 50 412 59
+rect 417 50 422 55
+rect 427 50 430 68
+rect 436 50 439 68
+rect 445 50 448 59
+rect 454 46 457 55
+rect 463 46 466 55
+rect 472 50 475 59
+rect 481 50 484 68
+rect 489 50 494 55
+rect 499 46 502 55
+<< m3contact >>
+rect 3 68 8 73
+rect 48 68 53 73
+rect 57 68 62 73
+rect 102 68 107 73
+rect 129 68 134 73
+rect 174 68 179 73
+rect 183 68 188 73
+rect 228 68 233 73
+rect 255 68 260 73
+rect 300 68 305 73
+rect 309 68 314 73
+rect 354 68 359 73
+rect 381 68 386 73
+rect 426 68 431 73
+rect 435 68 440 73
+rect 480 68 485 73
+rect 12 59 17 64
+rect 30 59 35 64
+rect 66 59 71 64
+rect 93 59 98 64
+rect 138 59 143 64
+rect 156 59 161 64
+rect 192 59 197 64
+rect 219 59 224 64
+rect 264 59 269 64
+rect 282 59 287 64
+rect 318 59 323 64
+rect 345 59 350 64
+rect 390 59 395 64
+rect 408 59 413 64
+rect 444 59 449 64
+rect 471 59 476 64
+rect 21 41 26 46
+rect 75 41 80 46
+rect 84 41 89 46
+rect 120 41 125 46
+rect 147 41 152 46
+rect 201 41 206 46
+rect 210 41 215 46
+rect 246 41 251 46
+rect 273 41 278 46
+rect 327 41 332 46
+rect 336 41 341 46
+rect 372 41 377 46
+rect 399 41 404 46
+rect 453 41 458 46
+rect 462 41 467 46
+rect 498 41 503 46
+<< metal3 >>
+rect 8 68 48 73
+rect 62 68 102 73
+rect 134 68 174 73
+rect 188 68 228 73
+rect 260 68 300 73
+rect 314 68 354 73
+rect 386 68 426 73
+rect 440 68 480 73
+rect 17 59 30 64
+rect 35 59 66 64
+rect 71 59 93 64
+rect 143 59 156 64
+rect 161 59 192 64
+rect 197 59 219 64
+rect 269 59 282 64
+rect 287 59 318 64
+rect 323 59 345 64
+rect 395 59 408 64
+rect 413 59 444 64
+rect 449 59 471 64
+rect 26 41 75 46
+rect 89 41 120 46
+rect 152 41 201 46
+rect 215 41 246 46
+rect 278 41 327 46
+rect 341 41 372 46
+rect 404 41 453 46
+rect 467 41 498 46
+use INV  pg0_ig
+timestamp 1794602292
+transform 1 0 27 0 1 0
+box -3 0 22 100
+use NAND2  pg0_n1
+timestamp 1794602292
+transform 1 0 0 0 1 0
+box -3 0 31 100
+use NAND2  pg0_n2
+timestamp 1794602292
+transform 1 0 45 0 1 0
+box -3 0 31 100
+use NAND2  pg0_n3
+timestamp 1794602292
+transform 1 0 72 0 1 0
+box -3 0 31 100
+use NAND2  pg0_n4
+timestamp 1794602292
+transform 1 0 99 0 1 0
+box -3 0 31 100
+use INV  pg1_ig
+timestamp 1794602292
+transform 1 0 153 0 1 0
+box -3 0 22 100
+use NAND2  pg1_n1
+timestamp 1794602292
+transform 1 0 126 0 1 0
+box -3 0 31 100
+use NAND2  pg1_n2
+timestamp 1794602292
+transform 1 0 171 0 1 0
+box -3 0 31 100
+use NAND2  pg1_n3
+timestamp 1794602292
+transform 1 0 198 0 1 0
+box -3 0 31 100
+use NAND2  pg1_n4
+timestamp 1794602292
+transform 1 0 225 0 1 0
+box -3 0 31 100
+use INV  pg2_ig
+timestamp 1794602292
+transform 1 0 279 0 1 0
+box -3 0 22 100
+use NAND2  pg2_n1
+timestamp 1794602292
+transform 1 0 252 0 1 0
+box -3 0 31 100
+use NAND2  pg2_n2
+timestamp 1794602292
+transform 1 0 297 0 1 0
+box -3 0 31 100
+use NAND2  pg2_n3
+timestamp 1794602292
+transform 1 0 324 0 1 0
+box -3 0 31 100
+use NAND2  pg2_n4
+timestamp 1794602292
+transform 1 0 351 0 1 0
+box -3 0 31 100
+use INV  pg3_ig
+timestamp 1794602292
+transform 1 0 405 0 1 0
+box -3 0 22 100
+use NAND2  pg3_n1
+timestamp 1794602292
+transform 1 0 378 0 1 0
+box -3 0 31 100
+use NAND2  pg3_n2
+timestamp 1794602292
+transform 1 0 423 0 1 0
+box -3 0 31 100
+use NAND2  pg3_n3
+timestamp 1794602292
+transform 1 0 450 0 1 0
+box -3 0 31 100
+use NAND2  pg3_n4
+timestamp 1794602292
+transform 1 0 477 0 1 0
+box -3 0 31 100
+<< labels >>
+rlabel metal1 -14 93 -13 94 0 vdd!
+rlabel metal1 517 3 518 4 0 gnd!
+rlabel metal3 5 70 6 71 0 a0
+rlabel metal3 131 70 132 71 0 a1
+rlabel metal3 257 70 258 71 0 a2
+rlabel metal3 383 70 384 71 0 a3
+rlabel metal3 23 43 24 44 0 b0
+rlabel metal3 149 43 150 44 0 b1
+rlabel metal3 275 43 276 44 0 b2
+rlabel metal3 401 43 402 44 0 b3
+rlabel metal2 41 52 42 53 0 g0
+rlabel metal2 167 52 168 53 0 g1
+rlabel metal2 293 52 294 53 0 g2
+rlabel metal2 419 52 420 53 0 g3
+rlabel metal2 113 52 114 53 0 p0
+rlabel metal2 239 52 240 53 0 p1
+rlabel metal2 365 52 366 53 0 p2
+rlabel metal2 491 52 492 53 0 p3
+rlabel metal3 14 61 15 62 0 pg0_x1
+rlabel metal3 59 70 60 71 0 pg0_x2
+rlabel metal3 86 43 87 44 0 pg0_x3
+rlabel metal3 140 61 141 62 0 pg1_x1
+rlabel metal3 185 70 186 71 0 pg1_x2
+rlabel metal3 212 43 213 44 0 pg1_x3
+rlabel metal3 266 61 267 62 0 pg2_x1
+rlabel metal3 311 70 312 71 0 pg2_x2
+rlabel metal3 338 43 339 44 0 pg2_x3
+rlabel metal3 392 61 393 62 0 pg3_x1
+rlabel metal3 437 70 438 71 0 pg3_x2
+rlabel metal3 464 43 465 44 0 pg3_x3
+<< end >>

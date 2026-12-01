@@ -1,0 +1,72 @@
+* BLK_DFF : FLAT extraction from the MAGIC layout, as a subcircuit
+.subckt BLK_DFF_EXT d clk q VDD VSS
+M1000 f_xmb f_xm VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1001 f_xs f_cb f_qm VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1002 f_cb clk VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1003 f_xmb f_xm VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1004 f_xm f_cb f_qm VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1005 f_xs clk q VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1006 f_xs clk f_qm VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1007 f_cb clk VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1008 f_xm clk d VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1009 f_xm clk f_qm VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1010 f_xs f_cb q VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1011 f_qm f_xmb VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1012 f_xm f_cb d VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1013 f_qm f_xmb VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1014 q f_xsb VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1015 f_xsb f_xs VDD VDD CMOSP w=1.8u l=0.18u ad=0.972p pd=4.68u as=0.81p ps=4.5u
+M1016 q f_xsb VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1017 f_xsb f_xs VSS VSS CMOSN w=0.9u l=0.18u ad=0.486p pd=2.88u as=0.405p ps=2.7u
+C0 f_cb f_xsb 0.04905f
+C1 f_xs f_xsb 0.13407f
+C2 clk f_xsb 0.00492f
+C3 q f_xsb 0.17603f
+C4 VSS f_xm 0.22228f
+C5 f_qm f_xmb 0.17603f
+C6 VDD f_xmb 0.40669f
+C7 VSS f_xsb 0.30269f
+C8 VDD f_qm 0.32113f
+C9 f_cb f_xmb 0.04905f
+C10 f_qm f_cb 0.17843f
+C11 f_xs f_qm 0.61987f
+C12 f_xmb clk 0.00492f
+C13 f_qm clk 0.58234f
+C14 VDD f_cb 0.32626f
+C15 VDD f_xs 0.20545f
+C16 VDD clk 0.25475f
+C17 f_xs f_cb 0.2728f
+C18 VDD q 0.26374f
+C19 f_cb clk 0.29177f
+C20 d VDD 0.05739f
+C21 f_xs clk 0.35893f
+C22 q f_cb 0.45054f
+C23 f_xmb VSS 0.30269f
+C24 f_qm VSS 0.2944f
+C25 f_xs q 0.62697f
+C26 d f_cb 0.19622f
+C27 q clk 0.01391f
+C28 d clk 0.01049f
+C29 f_xmb f_xm 0.13407f
+C30 f_qm f_xm 0.62965f
+C31 f_cb VSS 0.46509f
+C32 f_xs VSS 0.22228f
+C33 clk VSS 0.3671f
+C34 VDD f_xm 0.20522f
+C35 q VSS 0.21484f
+C36 d VSS 0.06792f
+C37 f_cb f_xm 0.14426f
+C38 clk f_xm 0.50825f
+C39 VDD f_xsb 0.40669f
+C40 d f_xm 0.61854f
+C41 q 0 0.42162f
+C42 f_qm 0 0.79f
+C43 d 0 0.06444f
+C44 f_xsb 0 0.54552f
+C45 f_xs 0 0.98275f
+C46 f_cb 0 1.30108f
+C47 f_xmb 0 0.54552f
+C48 f_xm 0 0.9365f
+C49 clk 0 1.60561f
+C50 VDD 0 12.6905f
+.ends BLK_DFF_EXT

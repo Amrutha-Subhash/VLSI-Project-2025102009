@@ -1,0 +1,48 @@
+VCD info: dumpfile tb_simd8.vcd opened for output.
+Test 1: 262144 vectors (2^17 x 2 modes), mismatches: 0
+Test 2: directed vectors   expected     got
+ mode  A    B   c0  | c8 c4  S  | c8 c4  S
+  0    ff   01   0  |  1  1  00  |  1  1  00     ok
+  0    0f   01   0  |  0  1  10  |  0  1  10     ok
+  0    ff   00   1  |  1  1  00  |  1  1  00     ok
+  0    08   08   0  |  0  1  10  |  0  1  10     ok
+  0    f0   10   0  |  1  0  00  |  1  0  00     ok
+  0    80   80   0  |  1  0  00  |  1  0  00     ok
+  0    aa   55   1  |  1  1  00  |  1  1  00     ok
+  0    99   77   1  |  1  1  11  |  1  1  11     ok
+  0    12   34   0  |  0  0  46  |  0  0  46     ok
+  0    00   00   0  |  0  0  00  |  0  0  00     ok
+  1    ff   01   0  |  0  1  f0  |  0  1  f0     ok
+  1    0f   01   0  |  0  1  00  |  0  1  00     ok
+  1    ff   00   1  |  0  1  f0  |  0  1  f0     ok
+  1    08   08   0  |  0  1  00  |  0  1  00     ok
+  1    f0   10   0  |  1  0  00  |  1  0  00     ok
+  1    80   80   0  |  1  0  00  |  1  0  00     ok
+  1    aa   55   1  |  0  1  f0  |  0  1  f0     ok
+  1    99   77   1  |  1  1  01  |  1  1  01     ok
+  1    12   34   0  |  0  0  46  |  0  0  46     ok
+  1    00   00   0  |  0  0  00  |  0  0  00     ok
+Test 3: A=FF B=01 mode 0 -> c8=1 c4=1 S=00 (expect 1 1 00)
+        A=FF B=01 mode 1 -> c8=0 c4=1 S=f0 (expect 0 1 F0)
+        A=FF B=01 mode 0 -> c8=1 c4=1 S=00 (expect 1 1 00)
+Test 4: mode 0 A=FF B=00 c0=0 -> c8=0 c4=0 S=ff
+        mode 0 A=FF B=00 c0=1 -> c8=1 c4=1 S=00
+Test 4: mode 1 A=FF B=00 c0=0 -> c8=0 c4=0 S=ff
+        mode 1 A=FF B=00 c0=1 -> c8=0 c4=1 S=f0
+Test 5: registered circuit, 100 MHz
+ cyc mode  A   B  c0 | want c8 c4 S | got c8 c4 S
+  0   0   00  00  0  |    0  0  00  |    0  0  00     ok
+  1   0   ff  01  0  |    1  1  00  |    1  1  00     ok
+  2   1   ff  01  0  |    0  1  f0  |    0  1  f0     ok
+  3   0   ff  00  1  |    1  1  00  |    1  1  00     ok
+  4   1   ff  00  1  |    0  1  f0  |    0  1  f0     ok
+  5   0   aa  55  0  |    0  0  ff  |    0  0  ff     ok
+  6   1   99  77  1  |    1  1  01  |    1  1  01     ok
+  7   0   99  77  1  |    1  1  11  |    1  1  11     ok
+  8   1   88  88  0  |    1  1  00  |    1  1  00     ok
+  9   0   88  88  0  |    1  1  10  |    1  1  10     ok
+ 10   0   12  34  0  |    0  0  46  |    0  0  46     ok
+ 11   0   00  00  0  |    0  0  00  |    0  0  00     ok
+TOTAL: 262185 checks, 0 errors
+PASS
+tb_simd8.v:163: $finish called at 262358000 (1ps)

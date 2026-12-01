@@ -1,0 +1,25 @@
+* SPICE3 file created from TG_flat.ext - technology: scmos
+
+M1000 B EN A gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.405p ps=2.7u
+M1001 B ENB A vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.81p ps=4.5u
+C0 vdd EN 0.00918f
+C1 A EN 0.19211f
+C2 B ENB 0.12847f
+C3 B gnd 0.06804f
+C4 B vdd 0.05741f
+C5 B A 0.61766f
+C6 B EN 0.00492f
+C7 gnd ENB 0.04899f
+C8 vdd ENB 0.05095f
+C9 A ENB 0.00699f
+C10 gnd A 0.06792f
+C11 EN ENB 0.00755f
+C12 gnd EN 0.0913f
+C13 vdd A 0.05739f
+C14 EN 0 0.23412f **FLOATING
+C15 B 0 0.07231f **FLOATING
+C16 A 0 0.06444f **FLOATING
+C17 ENB 0 0.24518f **FLOATING
+C18 vdd 0 2.23807f

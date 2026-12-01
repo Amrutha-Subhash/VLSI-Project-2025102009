@@ -1,0 +1,120 @@
+timestamp 0
+version 
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "q" 122 421.619 190 12 ndif 110 62 220 102 0 0 0 0 0 0 0 0 0 0 586 308 178 120 115 56 0 0 0 0 0 0
+equiv "q" "f_is2.Y"
+equiv "q" "f_t4.A"
+node "f_qm" 202 790.003 82 12 ndif 160 92 320 152 0 0 0 0 0 0 0 0 0 0 879 462 267 180 295 128 0 0 0 0 0 0
+equiv "f_qm" "f_im2.Y"
+equiv "f_qm" "f_t2.A"
+equiv "f_qm" "f_t3.A"
+node "d" 45 64.4448 30 12 ndif 50 30 100 50 0 0 0 0 0 0 0 0 0 0 293 154 25 20 0 0 0 0 0 0 0 0
+equiv "d" "f_t1.A"
+node "f_xsb" 348 545.523 172 12 ndif 60 32 120 52 0 0 0 0 0 0 180 174 0 0 342 186 178 120 70 38 0 0 0 0 0 0
+equiv "f_xsb" "f_is1.Y"
+equiv "f_xsb" "f_is2.A"
+node "f_xs" 427 982.746 145 12 ndif 120 64 240 104 0 0 0 0 0 0 180 174 0 0 635 340 267 180 385 164 0 0 0 0 0 0
+equiv "f_xs" "f_is1.A"
+equiv "f_xs" "f_t3.B"
+equiv "f_xs" "f_t4.B"
+node "f_cb" 885 1301.08 10 12 ndif 60 32 120 52 0 0 0 0 0 0 444 444 0 0 553 314 310 210 970 398 0 0 0 0 0 0
+equiv "f_cb" "f_ick.Y"
+equiv "f_cb" "f_t1.EN"
+equiv "f_cb" "f_t2.ENB"
+equiv "f_cb" "f_t3.ENB"
+equiv "f_cb" "f_t4.EN"
+node "f_xmb" 348 545.523 64 12 ndif 60 32 120 52 0 0 0 0 0 0 180 174 0 0 342 186 178 120 70 38 0 0 0 0 0 0
+equiv "f_xmb" "f_im1.Y"
+equiv "f_xmb" "f_im2.A"
+node "f_xm" 427 936.502 37 12 ndif 120 64 240 104 0 0 0 0 0 0 180 174 0 0 635 340 267 180 385 164 0 0 0 0 0 0
+equiv "f_xm" "f_im1.A"
+equiv "f_xm" "f_t1.B"
+equiv "f_xm" "f_t2.B"
+node "clk" 1171 1605.61 3 44 pc 0 0 0 0 0 0 0 0 0 0 624 618 0 0 309 192 310 210 1150 470 0 0 0 0 0 0
+equiv "clk" "f_ick.A"
+equiv "clk" "f_t1.ENB"
+equiv "clk" "f_t2.EN"
+equiv "clk" "f_t3.EN"
+equiv "clk" "f_t4.ENB"
+node "gnd!" 395 558.691 -3 0 pw 250 150 144 144 0 0 0 0 12050 582 0 0 0 0 2260 646 0 0 0 0 0 0 0 0 0 0
+equiv "gnd!" "f_ick.gnd!"
+equiv "gnd!" "f_im1.gnd!"
+equiv "gnd!" "f_im2.gnd!"
+equiv "gnd!" "f_is1.gnd!"
+equiv "gnd!" "f_is2.gnd!"
+equiv "gnd!" "f_t1.gnd!"
+equiv "gnd!" "f_t2.gnd!"
+equiv "gnd!" "f_t3.gnd!"
+equiv "gnd!" "f_t4.gnd!"
+node "vdd!" 4929 12690.5 -3 50 nw 144 144 500 250 12050 582 0 0 0 0 0 0 0 0 2460 746 0 0 0 0 0 0 0 0 0 0
+equiv "vdd!" "f_ick.vdd!"
+equiv "vdd!" "f_im1.vdd!"
+equiv "vdd!" "f_im2.vdd!"
+equiv "vdd!" "f_is1.vdd!"
+equiv "vdd!" "f_is2.vdd!"
+equiv "vdd!" "f_t1.vdd!"
+equiv "vdd!" "f_t2.vdd!"
+equiv "vdd!" "f_t3.vdd!"
+equiv "vdd!" "f_t4.vdd!"
+cap "d" "gnd!" 67.9175
+cap "gnd!" "f_cb" 465.092
+cap "d" "f_xm" 618.543
+cap "d" "clk" 10.4863
+cap "f_cb" "f_xm" 144.258
+cap "f_cb" "clk" 291.768
+cap "f_cb" "f_xsb" 49.0533
+cap "f_xs" "f_cb" 272.797
+cap "gnd!" "f_xmb" 302.689
+cap "f_qm" "vdd!" 321.13
+cap "q" "vdd!" 263.744
+cap "f_xmb" "clk" 4.91529
+cap "f_xmb" "f_xm" 134.069
+cap "gnd!" "f_xm" 222.275
+cap "gnd!" "clk" 367.101
+cap "d" "vdd!" 57.3869
+cap "clk" "f_xm" 508.251
+cap "f_cb" "vdd!" 326.261
+cap "gnd!" "f_xsb" 302.689
+cap "gnd!" "f_xs" 222.275
+cap "f_qm" "f_cb" 178.432
+cap "clk" "f_xsb" 4.91529
+cap "f_xs" "clk" 358.929
+cap "q" "f_cb" 450.54
+cap "f_xs" "f_xsb" 134.069
+cap "f_xmb" "vdd!" 406.694
+cap "f_qm" "f_xmb" 176.027
+cap "d" "f_cb" 196.215
+cap "vdd!" "f_xm" 205.218
+cap "clk" "vdd!" 254.745
+cap "gnd!" "f_qm" 294.402
+cap "gnd!" "q" 214.841
+cap "f_qm" "f_xm" 629.646
+cap "f_qm" "clk" 582.338
+cap "vdd!" "f_xsb" 406.694
+cap "f_xs" "vdd!" 205.454
+cap "q" "clk" 13.9063
+cap "f_cb" "f_xmb" 49.0533
+cap "f_xs" "f_qm" 619.866
+cap "f_xs" "q" 626.967
+cap "q" "f_xsb" 176.027
+fet nfet 215 12 216 13 20 24 "gnd!" "f_cb" 4 0 "q" 10 50,30 "f_xs" 10 60,32
+fet nfet 188 12 189 13 20 24 "gnd!" "f_xsb" 4 0 "gnd!" 10 50,30 "q" 10 60,32
+fet nfet 170 12 171 13 20 24 "gnd!" "f_xs" 4 0 "gnd!" 10 50,30 "f_xsb" 10 60,32
+fet nfet 143 12 144 13 20 24 "gnd!" "clk" 4 0 "f_qm" 10 50,30 "f_xs" 10 60,32
+fet nfet 107 12 108 13 20 24 "gnd!" "clk" 4 0 "f_qm" 10 50,30 "f_xm" 10 60,32
+fet nfet 80 12 81 13 20 24 "gnd!" "f_xmb" 4 0 "gnd!" 10 50,30 "f_qm" 10 60,32
+fet nfet 62 12 63 13 20 24 "gnd!" "f_xm" 4 0 "gnd!" 10 50,30 "f_xmb" 10 60,32
+fet nfet 35 12 36 13 20 24 "gnd!" "f_cb" 4 0 "d" 10 50,30 "f_xm" 10 60,32
+fet nfet 8 12 9 13 20 24 "gnd!" "clk" 4 0 "gnd!" 10 50,30 "f_cb" 10 60,32
+fet pfet 215 66 216 67 40 44 "vdd!" "clk" 4 0 "q" 20 100,50 "f_xs" 20 120,52
+fet pfet 188 66 189 67 40 44 "vdd!" "f_xsb" 4 0 "vdd!" 20 100,50 "q" 20 120,52
+fet pfet 170 66 171 67 40 44 "vdd!" "f_xs" 4 0 "vdd!" 20 100,50 "f_xsb" 20 120,52
+fet pfet 143 66 144 67 40 44 "vdd!" "f_cb" 4 0 "f_qm" 20 100,50 "f_xs" 20 120,52
+fet pfet 107 66 108 67 40 44 "vdd!" "f_cb" 4 0 "f_qm" 20 100,50 "f_xm" 20 120,52
+fet pfet 80 66 81 67 40 44 "vdd!" "f_xmb" 4 0 "vdd!" 20 100,50 "f_qm" 20 120,52
+fet pfet 62 66 63 67 40 44 "vdd!" "f_xm" 4 0 "vdd!" 20 100,50 "f_xmb" 20 120,52
+fet pfet 35 66 36 67 40 44 "vdd!" "clk" 4 0 "d" 20 100,50 "f_xm" 20 120,52
+fet pfet 8 66 9 67 40 44 "vdd!" "clk" 4 0 "vdd!" 20 100,50 "f_cb" 20 120,52

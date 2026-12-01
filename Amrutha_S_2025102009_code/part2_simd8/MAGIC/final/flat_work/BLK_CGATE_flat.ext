@@ -1,0 +1,64 @@
+timestamp 0
+version 
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "a_28_12#" 19 0 28 12 ndif 140 54 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "cg" 190 653.438 55 12 ndif 180 96 360 156 0 0 0 0 0 0 0 0 0 0 879 462 186 126 205 92 0 0 0 0 0 0
+equiv "cg" "cg_o.Y"
+equiv "cg" "cg_o1.Y"
+equiv "cg" "cg_o2.Y"
+node "cg_x" 1010 1277.33 21 12 ndif 100 50 140 54 0 0 0 0 0 0 540 522 0 0 476 268 248 168 295 128 0 0 0 0 0 0
+equiv "cg_x" "cg_n.Y"
+equiv "cg_x" "cg_o.A"
+equiv "cg_x" "cg_o1.A"
+equiv "cg_x" "cg_o2.A"
+node "cg_mb" 348 422.488 10 12 ndif 60 32 120 52 0 0 0 0 0 0 184 176 0 0 342 186 124 84 160 74 0 0 0 0 0 0
+equiv "cg_mb" "cg_im.Y"
+equiv "cg_mb" "cg_n.B"
+node "cy" 309 134.56 21 44 pc 0 0 0 0 0 0 0 0 0 0 180 174 0 0 49 32 25 20 0 0 0 0 0 0 0 0
+equiv "cy" "cg_n.A"
+node "mode" 309 310.07 3 44 pc 0 0 0 0 0 0 0 0 0 0 180 174 0 0 49 32 25 20 0 0 0 0 0 0 0 0
+equiv "mode" "cg_im.A"
+node "gnd!" 278 325.42 -3 0 pw 320 172 80 80 0 0 0 0 5300 312 0 0 0 0 1220 396 0 0 0 0 0 0 0 0 0 0
+equiv "gnd!" "cg_im.gnd!"
+equiv "gnd!" "cg_n.gnd!"
+equiv "gnd!" "cg_o.gnd!"
+equiv "gnd!" "cg_o1.gnd!"
+equiv "gnd!" "cg_o2.gnd!"
+node "vdd!" 2354 5641.81 -3 50 nw 80 80 620 302 5300 312 0 0 0 0 0 0 0 0 1472 522 0 0 0 0 0 0 0 0 0 0
+equiv "vdd!" "cg_im.vdd!"
+equiv "vdd!" "cg_n.vdd!"
+equiv "vdd!" "cg_o.vdd!"
+equiv "vdd!" "cg_o1.vdd!"
+equiv "vdd!" "cg_o2.vdd!"
+cap "cy" "cg_mb" 247.197
+cap "cg_x" "gnd!" 326.134
+cap "cg_x" "vdd!" 546.674
+cap "vdd!" "mode" 52.2182
+cap "gnd!" "mode" 86.3119
+cap "cy" "cg_x" 174.284
+cap "cg_x" "a_28_12#" 0.674546
+cap "cy" "gnd!" 64.5142
+cap "cy" "vdd!" 51.6668
+cap "cg_x" "cg_mb" 485.043
+cap "cg_x" "cg" 630.747
+cap "cg_mb" "mode" 127.687
+cap "gnd!" "a_28_12#" 0.589333
+cap "cg_mb" "gnd!" 216.754
+cap "cg_mb" "vdd!" 406.429
+cap "gnd!" "cg" 555.13
+cap "cg" "vdd!" 915.445
+fet nfet 89 12 90 13 20 24 "gnd!" "cg_x" 4 0 "gnd!" 10 50,30 "cg" 10 60,32
+fet nfet 71 12 72 13 20 24 "gnd!" "cg_x" 4 0 "gnd!" 10 50,30 "cg" 10 60,32
+fet nfet 53 12 54 13 20 24 "gnd!" "cg_x" 4 0 "gnd!" 10 50,30 "cg" 10 60,32
+fet nfet 35 12 36 13 40 44 "gnd!" "cg_mb" 4 0 "a_28_12#" 20 70,27 "gnd!" 20 120,52
+fet nfet 26 12 27 13 40 44 "gnd!" "cy" 4 0 "cg_x" 20 100,50 "a_28_12#" 20 70,27
+fet nfet 8 12 9 13 20 24 "gnd!" "mode" 4 0 "gnd!" 10 50,30 "cg_mb" 10 60,32
+fet pfet 89 66 90 67 40 44 "vdd!" "cg_x" 4 0 "vdd!" 20 100,50 "cg" 20 120,52
+fet pfet 71 66 72 67 40 44 "vdd!" "cg_x" 4 0 "vdd!" 20 100,50 "cg" 20 120,52
+fet pfet 53 66 54 67 40 44 "vdd!" "cg_x" 4 0 "vdd!" 20 100,50 "cg" 20 120,52
+fet pfet 35 66 36 67 40 44 "vdd!" "cg_mb" 4 0 "cg_x" 20 70,27 "vdd!" 20 120,52
+fet pfet 26 66 27 67 40 44 "vdd!" "cy" 4 0 "vdd!" 20 100,50 "cg_x" 20 70,27
+fet pfet 8 66 9 67 40 44 "vdd!" "mode" 4 0 "vdd!" 20 100,50 "cg_mb" 20 120,52

@@ -1,0 +1,41 @@
+* Carry-gating cell (post)
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+.include "post/BLK_CGATE_post.spice"
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+Vcy cy 0 PWL(0 0 1.975n 0 2.025n 1.8 3.975n 1.8 4.025n 0 4.975n 0 5.025n 1.8 5.975n 1.8 6.025n 0 6.975n 0 
++ 7.025n 1.8 10n 1.8 )
+Vmode mode 0 PWL(0 0 0.975n 0 1.025n 1.8 1.975n 1.8 2.025n 0 2.975n 0 3.025n 1.8 3.975n 1.8 4.025n 0 6.975n 0 
++ 7.025n 1.8 7.975n 1.8 8.025n 0 10n 0 )
+Xdut cy mode cg vdd 0 BLK_CGATE_EXT
+XL0 cg vdd l0 vdd 0 NAND2
+XL1 cg vdd l1 vdd 0 NAND2
+XL2 cg vdd l2 vdd 0 NAND2
+XL3 cg vdd l3 vdd 0 NAND2
+XL4 cg vdd l4 vdd 0 NAND2
+XL5 cg vdd l5 vdd 0 NAND2
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 1p 9n
+meas tran tplh TRIG v(cy) VAL=0.9 RISE=2 TARG v(cg) VAL=0.9 RISE=2
+meas tran tphl TRIG v(cy) VAL=0.9 FALL=2 TARG v(cg) VAL=0.9 FALL=2
+meas tran tm_off TRIG v(mode) VAL=0.9 RISE=2 TARG v(cg) VAL=0.9 FALL=3
+meas tran v0 FIND v(cg) AT=0.95n
+meas tran v1 FIND v(cg) AT=1.95n
+meas tran v2 FIND v(cg) AT=2.95n
+meas tran v3 FIND v(cg) AT=3.95n
+meas tran v4 FIND v(cg) AT=4.95n
+meas tran v5 FIND v(cg) AT=5.95n
+meas tran v6 FIND v(cg) AT=6.95n
+meas tran v7 FIND v(cg) AT=7.95n
+meas tran v8 FIND v(cg) AT=8.95n
+set curplottitle="Amrutha-S-2025102009-PartII-Q2-carry-gating-cell-post"
+hardcopy plots/cgate_post.ps v(mode)+4 v(cy)+2 v(cg)
+.endc
+.end

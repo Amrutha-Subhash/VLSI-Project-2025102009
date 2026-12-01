@@ -1,0 +1,185 @@
+{
+ "BLK_CGATE": {
+  "name": "BLK_CGATE",
+  "rows": 1,
+  "width": 99,
+  "height": 108,
+  "row_y": [
+   0
+  ],
+  "row_w": [
+   99
+  ],
+  "transistors": 12,
+  "nets": 5,
+  "width_um": 8.91,
+  "height_um": 9.72,
+  "drc": [
+   "DRCCOUNT BLK_CGATE 0"
+  ],
+  "ext_transistors": 12,
+  "ext_caps": 23
+ },
+ "SIMD8_CORE": {
+  "name": "SIMD8_CORE",
+  "rows": 4,
+  "width": 1008,
+  "height": 441,
+  "row_y": [
+   0,
+   108,
+   225,
+   333
+  ],
+  "row_w": [
+   1008,
+   756,
+   855,
+   1008
+  ],
+  "transistors": 508,
+  "nets": 165,
+  "width_um": 90.72,
+  "height_um": 39.69,
+  "drc": [
+   "DRCCOUNT SIMD8_CORE 0"
+  ],
+  "ext_transistors": 508,
+  "ext_caps": 1888
+ },
+ "BASE8_CORE": {
+  "name": "BASE8_CORE",
+  "rows": 4,
+  "width": 1008,
+  "height": 441,
+  "row_y": [
+   0,
+   108,
+   225,
+   333
+  ],
+  "row_w": [
+   1008,
+   756,
+   756,
+   1008
+  ],
+  "transistors": 496,
+  "nets": 161,
+  "width_um": 90.72,
+  "height_um": 39.69,
+  "drc": [
+   "DRCCOUNT BASE8_CORE 0"
+  ],
+  "ext_transistors": 496,
+  "ext_caps": 1866
+ },
+ "SIMD8_CG1": {
+  "name": "SIMD8_CG1",
+  "rows": 4,
+  "width": 1008,
+  "height": 441,
+  "row_y": [
+   0,
+   108,
+   225,
+   333
+  ],
+  "row_w": [
+   1008,
+   756,
+   819,
+   1008
+  ],
+  "transistors": 504,
+  "nets": 165,
+  "width_um": 90.72,
+  "height_um": 39.69,
+  "drc": [
+   "DRCCOUNT SIMD8_CG1 0"
+  ],
+  "ext_transistors": 504,
+  "ext_caps": 1884
+ },
+ "SIMD8_CG2": {
+  "name": "SIMD8_CG2",
+  "rows": 4,
+  "width": 1008,
+  "height": 441,
+  "row_y": [
+   0,
+   108,
+   225,
+   333
+  ],
+  "row_w": [
+   1008,
+   756,
+   837,
+   1008
+  ],
+  "transistors": 506,
+  "nets": 165,
+  "width_um": 90.72,
+  "height_um": 39.69,
+  "drc": [
+   "DRCCOUNT SIMD8_CG2 0"
+  ],
+  "ext_transistors": 506,
+  "ext_caps": 1886
+ },
+ "SIMD8_CG3": {
+  "name": "SIMD8_CG3",
+  "rows": 4,
+  "width": 1008,
+  "height": 441,
+  "row_y": [
+   0,
+   108,
+   225,
+   333
+  ],
+  "row_w": [
+   1008,
+   756,
+   855,
+   1008
+  ],
+  "transistors": 508,
+  "nets": 165,
+  "width_um": 90.72,
+  "height_um": 39.69,
+  "drc": [
+   "DRCCOUNT SIMD8_CG3 0"
+  ],
+  "ext_transistors": 508,
+  "ext_caps": 1888
+ },
+ "SIMD8_CG4": {
+  "name": "SIMD8_CG4",
+  "rows": 4,
+  "width": 1008,
+  "height": 441,
+  "row_y": [
+   0,
+   108,
+   225,
+   333
+  ],
+  "row_w": [
+   1008,
+   756,
+   873,
+   1008
+  ],
+  "transistors": 510,
+  "nets": 165,
+  "width_um": 90.72,
+  "height_um": 39.69,
+  "drc": [
+   "DRCCOUNT SIMD8_CG4 0"
+  ],
+  "ext_transistors": 510,
+  "ext_caps": 1891
+ }
+}

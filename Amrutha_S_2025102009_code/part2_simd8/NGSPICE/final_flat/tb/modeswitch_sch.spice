@@ -1,0 +1,43 @@
+* SIMD8 mode switching (sch)
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VA0 a0 0 DC 1.8
+VB0 b0 0 DC 1.8
+VA1 a1 0 DC 1.8
+VB1 b1 0 DC 0
+VA2 a2 0 DC 1.8
+VB2 b2 0 DC 0
+VA3 a3 0 DC 1.8
+VB3 b3 0 DC 0
+VA4 a4 0 DC 1.8
+VB4 b4 0 DC 0
+VA5 a5 0 DC 1.8
+VB5 b5 0 DC 0
+VA6 a6 0 DC 1.8
+VB6 b6 0 DC 0
+VA7 a7 0 DC 1.8
+VB7 b7 0 DC 0
+VC0 c0 0 DC 0
+VMODE mode 0 PULSE(0 1.8 1.975n 50p 50p 1.95n 4n)
+Xdut a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 c0 mode s0 s1 s2 s3 s4 s5 s6 s7 c4 c8 vdd 0 SIMD8_CORE
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 1p 6n
+meas tran s4_m01 TRIG v(mode) VAL=0.9 RISE=1 TARG v(s4) VAL=0.9 RISE=1
+meas tran s4_m10 TRIG v(mode) VAL=0.9 FALL=1 TARG v(s4) VAL=0.9 FALL=1
+meas tran s7_m01 TRIG v(mode) VAL=0.9 RISE=1 TARG v(s7) VAL=0.9 RISE=1
+meas tran s7_m10 TRIG v(mode) VAL=0.9 FALL=1 TARG v(s7) VAL=0.9 FALL=1
+meas tran c8_m01 TRIG v(mode) VAL=0.9 RISE=1 TARG v(c8) VAL=0.9 FALL=1
+meas tran c8_m10 TRIG v(mode) VAL=0.9 FALL=1 TARG v(c8) VAL=0.9 RISE=1
+set curplottitle="Amrutha-S-2025102009-PartII-Q3-mode-switch-A=FF-B=01-sch"
+hardcopy plots/modeswitch_sch.ps v(mode)+12 v(c4)+10 v(xdut.c4g)+8 v(s4)+6 v(s7)+4 v(c8)+2 v(s0)
+.endc
+.end

@@ -1,0 +1,36 @@
+cgate sch  errors 0  tpLH 107.3 ps  tpHL 125.2 ps
+cgate post errors 0  tpLH 133.8 ps  tpHL 156.7 ps
+crit base  sch   Cin0->slowest s5_hl  436.5 ps | Cin0->S7 rise-edge 436.3 ps
+crit base  post  Cin0->slowest s5_hl  571.2 ps | Cin0->S7 rise-edge 566.4 ps
+crit simd0 sch   Cin0->slowest s7_lh  464.9 ps | Cin0->S7 rise-edge 444.8 ps
+crit simd0 post  Cin0->slowest s5_lh  631.8 ps | Cin0->S7 rise-edge 596.7 ps
+crit simd1 sch   Cin0->slowest s3_lh  245.1 ps | Cin0->S7 rise-edge - ps
+crit simd1 post  Cin0->slowest s1_lh  336.6 ps | Cin0->S7 rise-edge - ps
+mode switch sch  s4_m01 336.4 s4_m10 299.9 s7_m01 429.5 s7_m10 404.5 c8_m01 241.7 c8_m10 218.2
+mode switch post s4_m01 452.9 s4_m10 401.2 s7_m01 579.3 s7_m10 538.6 c8_m01 330.6 c8_m10 296.7
+func base  sch  614 steps, 0 output errors | directed plot errors 0
+func base  post 614 steps, 0 output errors | directed plot errors 0
+func simd0 sch  614 steps, 0 output errors | directed plot errors 0
+func simd0 post 614 steps, 0 output errors | directed plot errors 0
+func simd1 sch  614 steps, 0 output errors | directed plot errors 0
+func simd1 post 614 steps, 0 output errors | directed plot errors 0
+search base  sch  1650 steps, 0 errors, tpd,max 858.7 ps (s5 fall: A=A7 B=07 C0=0 M=0 -> A=34 B=4B C0=1 M=0)
+search base  post 1650 steps, 0 errors, tpd,max 1139.7 ps (s5 fall: A=27 B=65 C0=1 M=0 -> A=87 B=BA C0=0 M=0)
+search simd0 sch  1650 steps, 0 errors, tpd,max 872.5 ps (s5 fall: A=A7 B=07 C0=0 M=0 -> A=34 B=4B C0=1 M=0)
+search simd0 post 1650 steps, 0 errors, tpd,max 1177.9 ps (s5 fall: A=27 B=65 C0=1 M=0 -> A=87 B=BA C0=0 M=0)
+search simd1 sch  1650 steps, 0 errors, tpd,max 676.4 ps (s3 fall: A=43 B=23 C0=0 M=1 -> A=55 B=CA C0=1 M=1)
+search simd1 post 1650 steps, 0 errors, tpd,max 905.9 ps (s3 fall: A=43 B=23 C0=0 M=1 -> A=55 B=CA C0=1 M=1)
+power sch  crit base  at 1074 MHz: 1.613 mW, 1.50 pJ/cycle, 0 errors
+power sch  crit simd0 at 1074 MHz: 1.679 mW, 1.56 pJ/cycle, 0 errors
+power sch  crit simd1 at 1074 MHz: 0.760 mW, 0.71 pJ/cycle, 0 errors
+power sch  rnd  base  at 1074 MHz: 2.233 mW, 2.08 pJ/cycle, 0 errors
+power sch  rnd  simd0 at 1074 MHz: 2.292 mW, 2.13 pJ/cycle, 0 errors
+power sch  rnd  simd1 at 1074 MHz: 2.100 mW, 1.95 pJ/cycle, 0 errors
+penalty sch  delay +8.5 ps (+1.95 %) | power crit +4.10 %, rnd +2.63 % | EDP crit +8.19 %
+power post crit base  at 764 MHz: 1.644 mW, 2.15 pJ/cycle, 0 errors
+power post crit simd0 at 764 MHz: 1.720 mW, 2.25 pJ/cycle, 0 errors
+power post crit simd1 at 764 MHz: 0.786 mW, 1.03 pJ/cycle, 0 errors
+power post rnd  base  at 764 MHz: 2.261 mW, 2.96 pJ/cycle, 0 errors
+power post rnd  simd0 at 764 MHz: 2.315 mW, 3.03 pJ/cycle, 0 errors
+power post rnd  simd1 at 764 MHz: 2.134 mW, 2.79 pJ/cycle, 0 errors
+penalty post delay +30.3 ps (+5.35 %) | power crit +4.60 %, rnd +2.40 % | EDP crit +16.09 %

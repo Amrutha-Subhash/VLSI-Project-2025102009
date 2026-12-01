@@ -1,0 +1,75 @@
+* BLK_XOR2 : extracted from MAGIC layout, as a subcircuit
+.subckt BLK_XOR2_EXT a b y VDD VSS
+* SPICE3 file created from BLK_XOR2.ext - technology: scmos
+
+M1000 VSS b x_n1/a_10_12# VSS CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1001 x_x1 a VDD VDD CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1002 x_n1/a_10_12# a x_x1 VSS CMOSN w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1003 VDD b x_x1 VDD CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1004 VSS x_x1 x_n2/a_10_12# VSS CMOSN w=1.8u l=0.18u
++  ad=3.888p pd=18.72u as=1.134p ps=4.86u
+M1005 x_x2 a VDD VDD CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=7.128p ps=36.72u
+M1006 x_n2/a_10_12# a x_x2 VSS CMOSN w=1.8u l=0.18u
++  ad=0 pd=0 as=0.81p ps=4.5u
+M1007 VDD x_x1 x_x2 VDD CMOSP w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1008 VSS x_x1 x_n3/a_10_12# VSS CMOSN w=1.8u l=0.18u
++  ad=0 pd=0 as=1.134p ps=4.86u
+M1009 x_x3 b VDD VDD CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=0 ps=0
+M1010 x_n3/a_10_12# b x_x3 VSS CMOSN w=1.8u l=0.18u
++  ad=0 pd=0 as=0.81p ps=4.5u
+M1011 VDD x_x1 x_x3 VDD CMOSP w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1012 VSS x_x3 x_n4/a_10_12# VSS CMOSN w=1.8u l=0.18u
++  ad=0 pd=0 as=1.134p ps=4.86u
+M1013 y x_x2 VDD VDD CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=0 ps=0
+M1014 x_n4/a_10_12# x_x2 y VSS CMOSN w=1.8u l=0.18u
++  ad=0 pd=0 as=0.81p ps=4.5u
+M1015 VDD x_x3 y VDD CMOSP w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+C0 VDD x_x3 0.43573f
+C1 x_x2 x_x3 0.13406f
+C2 x_n4/a_10_12# y 0
+C3 b VDD 0.14866f
+C4 x_x2 b 0.00701f
+C5 y x_x3 0.12939f
+C6 b a 0.26554f
+C7 x_x2 VDD 0.40668f
+C8 x_n1/a_10_12# VSS 0
+C9 a VDD 0.10349f
+C10 x_x2 a 0.20766f
+C11 VSS x_n2/a_10_12# 0
+C12 y VDD 0.35486f
+C13 x_x2 y 0.17634f
+C14 x_n3/a_10_12# x_x3 0
+C15 x_x1 VSS 0.20732f
+C16 VSS x_n4/a_10_12# 0
+C17 x_x1 x_n1/a_10_12# 0
+C18 VSS x_x3 0.28581f
+C19 b VSS 0.13435f
+C20 x_x2 VSS 0.29321f
+C21 VSS a 0.13973f
+C22 x_x1 x_x3 0.18347f
+C23 VSS y 0.14137f
+C24 x_x2 x_n2/a_10_12# 0
+C25 x_x1 b 0.53502f
+C26 x_x1 VDD 0.48689f
+C27 x_x1 x_x2 0.20043f
+C28 x_n3/a_10_12# VSS 0
+C29 x_x1 a 0.3108f
+C30 b x_x3 0.22296f
+C31 y 0 0.11035f
+C32 x_x2 0 0.49192f
+C33 VDD 0 6.15444f
+C34 x_x3 0 0.60578f
+C35 x_x1 0 0.65047f
+C36 b 0 0.53082f
+C37 a 0 0.5218f
+.ends BLK_XOR2_EXT

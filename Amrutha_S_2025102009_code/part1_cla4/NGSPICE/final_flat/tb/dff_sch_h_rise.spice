@@ -1,0 +1,24 @@
+* DFF characterisation (sch) h_rise
+.include "../TSMC_180nm.txt"
+.include "cells.lib"
+
+.temp 27
+.option method=gear
+VDD vdd 0 DC 1.8
+VCLK clk 0 PULSE(0 1.8 0.975n 50p 50p 0.95n 2n)
+Vd0 d0 0 PWL(0 0 2n 0 2.05n 1.8 2.95889n 1.8 3.00889n 0 7n 0 )
+X0 d0 clk q0 vdd 0 BLK_DFF
+XL0 q0 ql0 vdd 0 INV
+.control
+set noaskquit
+set hcopydevtype=postscript
+set hcopypscolor=1
+set color0=white
+set color1=black
+tran 1p 6n
+meas tran tr0 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q0) VAL=0.9 RISE=1 TD=2.5n
+meas tran tf0 TRIG v(clk) VAL=0.9 RISE=2 TARG v(q0) VAL=0.9 FALL=1 TD=2.5n
+meas tran qa0 FIND v(q0) AT=3.9n
+meas tran qb0 FIND v(q0) AT=4.9n
+.endc
+.end

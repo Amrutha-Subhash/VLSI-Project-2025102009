@@ -1,0 +1,26 @@
+* BLK_NAND2 : extracted from MAGIC layout (flat, with parasitic C)
+* SPICE3 file created from BLK_NAND2.ext - technology: scmos
+
+M1000 0 b n0/a_10_12# 0 CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1001 y a vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1002 n0/a_10_12# a y 0 CMOSN w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.81p ps=4.5u
+M1003 vdd b y vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+C0 b a 0.1295f
+C1 y 0 0.06712f
+C2 vdd y 0.35486f
+C3 n0/a_10_12# 0 0
+C4 n0/a_10_12# y 0
+C5 a 0 0.06437f
+C6 vdd a 0.05181f
+C7 a y 0.17427f
+C8 b 0 0.07021f
+C9 b vdd 0.05187f
+C10 b y 0.12374f
+C11 y 0 0.11035f
+C12 b 0 0.19954f
+C13 a 0 0.19182f
+C14 vdd 0 1.8909f

@@ -1,0 +1,66 @@
+magic
+tech scmos
+timestamp 1794603232
+<< checkpaint >>
+rect -167 -167 275 275
+<< metal1 >>
+rect -16 90 108 98
+rect 0 0 124 8
+<< metal2 >>
+rect 4 46 7 55
+rect 13 50 16 59
+rect 22 50 25 68
+rect 31 46 34 55
+rect 40 46 43 55
+rect 49 50 52 59
+rect 58 50 61 68
+rect 67 50 70 68
+rect 76 50 79 59
+rect 85 46 88 55
+rect 93 50 98 55
+rect 103 50 106 68
+<< m3contact >>
+rect 21 68 26 73
+rect 57 68 62 73
+rect 66 68 71 73
+rect 102 68 107 73
+rect 12 59 17 64
+rect 48 59 53 64
+rect 75 59 80 64
+rect 3 41 8 46
+rect 30 41 35 46
+rect 39 41 44 46
+rect 84 41 89 46
+<< metal3 >>
+rect 26 68 57 73
+rect 71 68 102 73
+rect 17 59 48 64
+rect 53 59 75 64
+rect 8 41 30 46
+rect 44 41 84 46
+use NAND2  x_n1
+timestamp 1794602292
+transform 1 0 0 0 1 0
+box -3 0 31 100
+use NAND2  x_n2
+timestamp 1794602292
+transform 1 0 27 0 1 0
+box -3 0 31 100
+use NAND2  x_n3
+timestamp 1794602292
+transform 1 0 54 0 1 0
+box -3 0 31 100
+use NAND2  x_n4
+timestamp 1794602292
+transform 1 0 81 0 1 0
+box -3 0 31 100
+<< labels >>
+rlabel metal1 -14 93 -13 94 0 vdd!
+rlabel metal1 121 3 122 4 0 gnd!
+rlabel metal3 5 43 6 44 0 a
+rlabel metal3 23 70 24 71 0 b
+rlabel metal3 14 61 15 62 0 x_x1
+rlabel metal3 41 43 42 44 0 x_x2
+rlabel metal3 68 70 69 71 0 x_x3
+rlabel metal2 95 52 96 53 0 y
+<< end >>

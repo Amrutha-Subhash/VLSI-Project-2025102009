@@ -1,0 +1,182 @@
+
+Magic  revision  - Compiled on .
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using NULL graphics device.
+Input style lambda=0.09(p): scaleFactor=9, multiplier=1
+/home/as/VLSI_PROJECT/Part1_Submission/Part1_CLA4/MAGIC/SCN6M_DEEP.09.tech27: line 13178: section drc:
+	OK types "space" in more than one plane.
+	Assuming same plane (active) as edge.
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+The following types are not handled by extraction and will be treated as non-electrical types:
+    n_field_implant p_field_implant nselect pselect glass filln filla fillb xp m1p m2p m3p m4p m5p m6p comment bb 
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Loading "evidence.tcl" from command line.
+Version  revision .  Compiled on .
+MAGIC version: 
+Cell INV read from current working directory
+=== INV (as built, with subcells) ===
+DRC_HIER INV 0
+DRC_WHY_BEGIN INV
+No errors found.
+
+DRC_WHY_END INV
+DRC_FLAT INV 0
+Extracting INV_flat into INV_flat.ext:
+Processing INV_flat
+INV_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED INV -> INV_flat.spice
+Cell NAND2 read from current working directory
+=== NAND2 (as built, with subcells) ===
+DRC_HIER NAND2 0
+DRC_WHY_BEGIN NAND2
+No errors found.
+
+DRC_WHY_END NAND2
+DRC_FLAT NAND2 0
+Extracting NAND2_flat into NAND2_flat.ext:
+Processing NAND2_flat
+NAND2_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED NAND2 -> NAND2_flat.spice
+Cell TG read from current working directory
+=== TG (as built, with subcells) ===
+DRC_HIER TG 0
+DRC_WHY_BEGIN TG
+No errors found.
+
+DRC_WHY_END TG
+DRC_FLAT TG 0
+Extracting TG_flat into TG_flat.ext:
+Processing TG_flat
+TG_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED TG -> TG_flat.spice
+Cell BLK_INV read from current working directory
+=== BLK_INV (as built, with subcells) ===
+DRC_HIER BLK_INV 0
+DRC_WHY_BEGIN BLK_INV
+No errors found.
+
+DRC_WHY_END BLK_INV
+DRC_FLAT BLK_INV 0
+Extracting BLK_INV_flat into BLK_INV_flat.ext:
+Processing BLK_INV_flat
+BLK_INV_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED BLK_INV -> BLK_INV_flat.spice
+Cell BLK_NAND2 read from current working directory
+=== BLK_NAND2 (as built, with subcells) ===
+DRC_HIER BLK_NAND2 0
+DRC_WHY_BEGIN BLK_NAND2
+No errors found.
+
+DRC_WHY_END BLK_NAND2
+DRC_FLAT BLK_NAND2 0
+Extracting BLK_NAND2_flat into BLK_NAND2_flat.ext:
+Processing BLK_NAND2_flat
+BLK_NAND2_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED BLK_NAND2 -> BLK_NAND2_flat.spice
+Cell BLK_XOR2 read from current working directory
+=== BLK_XOR2 (as built, with subcells) ===
+DRC_HIER BLK_XOR2 0
+DRC_WHY_BEGIN BLK_XOR2
+No errors found.
+
+DRC_WHY_END BLK_XOR2
+DRC_FLAT BLK_XOR2 0
+Extracting BLK_XOR2_flat into BLK_XOR2_flat.ext:
+Processing BLK_XOR2_flat
+BLK_XOR2_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED BLK_XOR2 -> BLK_XOR2_flat.spice
+Cell BLK_DFF read from current working directory
+=== BLK_DFF (as built, with subcells) ===
+DRC_HIER BLK_DFF 0
+DRC_WHY_BEGIN BLK_DFF
+No errors found.
+
+DRC_WHY_END BLK_DFF
+DRC_FLAT BLK_DFF 0
+Extracting BLK_DFF_flat into BLK_DFF_flat.ext:
+Processing BLK_DFF_flat
+BLK_DFF_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED BLK_DFF -> BLK_DFF_flat.spice
+Cell BLK_PG read from current working directory
+=== BLK_PG (as built, with subcells) ===
+DRC_HIER BLK_PG 0
+DRC_WHY_BEGIN BLK_PG
+No errors found.
+
+DRC_WHY_END BLK_PG
+DRC_FLAT BLK_PG 0
+Extracting BLK_PG_flat into BLK_PG_flat.ext:
+Processing BLK_PG_flat
+BLK_PG_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED BLK_PG -> BLK_PG_flat.spice
+Cell BLK_CARRY read from current working directory
+=== BLK_CARRY (as built, with subcells) ===
+DRC_HIER BLK_CARRY 0
+DRC_WHY_BEGIN BLK_CARRY
+No errors found.
+
+DRC_WHY_END BLK_CARRY
+DRC_FLAT BLK_CARRY 0
+Extracting BLK_CARRY_flat into BLK_CARRY_flat.ext:
+Processing BLK_CARRY_flat
+BLK_CARRY_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED BLK_CARRY -> BLK_CARRY_flat.spice
+Cell BLK_SUM read from current working directory
+=== BLK_SUM (as built, with subcells) ===
+DRC_HIER BLK_SUM 0
+DRC_WHY_BEGIN BLK_SUM
+No errors found.
+
+DRC_WHY_END BLK_SUM
+DRC_FLAT BLK_SUM 0
+Extracting BLK_SUM_flat into BLK_SUM_flat.ext:
+Processing BLK_SUM_flat
+BLK_SUM_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED BLK_SUM -> BLK_SUM_flat.spice
+Cell CLA4_CORE read from current working directory
+=== CLA4_CORE (as built, with subcells) ===
+DRC_HIER CLA4_CORE 0
+DRC_WHY_BEGIN CLA4_CORE
+No errors found.
+
+DRC_WHY_END CLA4_CORE
+DRC_FLAT CLA4_CORE 0
+Extracting CLA4_CORE_flat into CLA4_CORE_flat.ext:
+Processing CLA4_CORE_flat
+CLA4_CORE_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED CLA4_CORE -> CLA4_CORE_flat.spice
+Cell CLA4_TOP read from current working directory
+=== CLA4_TOP (as built, with subcells) ===
+DRC_HIER CLA4_TOP 0
+DRC_WHY_BEGIN CLA4_TOP
+No errors found.
+
+DRC_WHY_END CLA4_TOP
+DRC_FLAT CLA4_TOP 0
+Extracting CLA4_TOP_flat into CLA4_TOP_flat.ext:
+Processing CLA4_TOP_flat
+CLA4_TOP_flat.ext, line 2: Not enough tokens for version line
+exttospice finished.
+EXTRACTED CLA4_TOP -> CLA4_TOP_flat.spice
