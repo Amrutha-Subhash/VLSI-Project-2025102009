@@ -12,10 +12,6 @@
 
 Tools: MAGIC 8.3, NGSPICE 47, Icarus Verilog, Vivado 2026.1, Python 3 with matplotlib.
 
-**AI use:** An AI assistant (Claude) was used, with the instructor's permission, for scripting the
-layout/simulation flow, generating report text and debugging. The FPGA build, hardware testing and
-oscilloscope measurements were done by me.
-
 Quick check of the Verilog (needs Icarus Verilog):
 ```
 cd Amrutha_S_2025102009_code/part3_verilog/simd8
